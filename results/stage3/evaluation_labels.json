@@ -1,0 +1,22 @@
+[
+  {"id":"Q01","present":true,"prior_review":"miss","verified_review":"miss","reference":"V1 59.5s; multiple waiting-room benches.","reason":"Both return the locker hallway rather than the waiting room."},
+  {"id":"Q02","present":true,"prior_review":"clear","verified_review":"clear","reference":"V2 17.5s.","reason":"White bus in the foreground; unchanged."},
+  {"id":"Q03","present":true,"prior_review":"plausible","verified_review":"plausible","reference":"V2 31s.","reason":"Cyclist near parked cars; exact between-cars relation ambiguous."},
+  {"id":"Q04","present":true,"prior_review":"clear","verified_review":"clear","reference":"V1 23s.","reason":"Seated person near pink bench and window; unchanged."},
+  {"id":"Q05","present":true,"prior_review":"miss","verified_review":"miss","reference":"V2 around 50–55s, after bus and bicycle.","reason":"Both select earlier frames while the bus is visible; no order reasoning."},
+  {"id":"Q06","present":true,"prior_review":"clear","verified_review":"clear","reference":"V1 3s.","reason":"Camouflage backpack on black bench; unchanged."},
+  {"id":"Q07","present":true,"prior_review":"clear","verified_review":"clear","reference":"V2 30s.","reason":"Small red hydrant on grass; unchanged."},
+  {"id":"Q08","present":true,"prior_review":"clear","verified_review":"miss","reference":"V3 20s.","reason":"Previously correct silver dispensers in gym; verification picks V4 snack table instead."},
+  {"id":"Q09","present":true,"prior_review":"clear","verified_review":"clear","reference":"V4 14s.","reason":"Orange snack packets on table near lockers; unchanged."},
+  {"id":"Q10","present":true,"prior_review":"miss","verified_review":"rejected_present","reference":"V3 0–10s; red top to left of chair block.","reason":"Prior frame lacks exact left-of relation; final system falsely rejects genuinely present scene."},
+  {"id":"Q11","present":true,"prior_review":"miss","verified_review":"rejected_present","reference":"V4 28–34s; person bending over bag.","reason":"Prior frame is walking pedestrian in V1. Final abstention is better than the wrong evidence but misses real event."},
+  {"id":"Q12","present":true,"prior_review":"miss","verified_review":"rejected_present","reference":"V3 44–50s; light-blue clothing, reaches toward drinks.","reason":"Prior frame is person approaching the table, not reaching. Final rejects the genuine event."},
+  {"id":"Q13","present":true,"prior_review":"plausible","verified_review":"plausible","reference":"V4 9–10s, standing-up transition.","reason":"Both choose 10s, near the transition; surrounding frames are needed for exact action."},
+  {"id":"Q14","present":false,"prior_review":"miss","verified_review":"rejected_absent","reference":"V3 gym has walking people and chairs; cyclist appears in V2 outside.","reason":"High scene score without cyclist; leading-facet gap rejects."},
+  {"id":"Q15","present":true,"prior_review":"miss","verified_review":"clear","reference":"V1 49s, sign at left by pale wall.","reason":"Prior hallway distractor conflicts on black pole; valid waiting-room candidate passes instead."},
+  {"id":"Q16","present":false,"prior_review":"miss","verified_review":"rejected_absent","reference":"V2 15.5s bus is white/dark blue.","reason":"Counterfactual color score is higher than requested yellow; all candidates fail."},
+  {"id":"Q17","present":true,"prior_review":"clear","verified_review":"miss","reference":"V1 27s, beige handbag next to seated light-top person.","reason":"True small object rejected by facet/primary gaps; wrong V4 hallway fallback passes."},
+  {"id":"Q18","present":false,"prior_review":"miss","verified_review":"rejected_absent","reference":"V4 hallway sequence; no bright yellow motorcycle helmet visible.","reason":"Prior retrieves people near snack table without helmet; color conflict and other gates reject."},
+  {"id":"Q19","present":true,"prior_review":"miss","verified_review":"miss","reference":"V4 around 8s, sunglasses-wearing customer extending hand toward seller; exact exchange is somewhat ambiguous.","reason":"Both choose 56s: correct snack table and customer, but no clear customer reach/exchange at the selected instant. Presence label is a manual plausible judgment."},
+  {"id":"Q20","present":false,"prior_review":"miss","verified_review":"rejected_absent","reference":"V1 has pink bench but no bicycle; bicycle appears in V2 parking lot.","reason":"The baseline selects waiting room without bicycle; multiple gates reject."}
+]

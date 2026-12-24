@@ -1,0 +1,27 @@
+{
+  "calibration_ids": [
+    "Q02",
+    "Q04",
+    "Q06",
+    "Q07",
+    "Q14",
+    "Q15",
+    "Q16"
+  ],
+  "evaluation_ids": [
+    "Q01",
+    "Q03",
+    "Q05",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20"
+  ],
+  "split_note": "Chosen before inspecting new-query scores or held-out evidence. Includes earlier clear matches, two plausible absent requests and one new likely present request. Earlier 13 were seen during checkpoint-2 development, so evaluation is held out only from checkpoint-3 rejection tuning."
+}

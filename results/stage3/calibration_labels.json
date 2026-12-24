@@ -1,0 +1,9 @@
+[
+  {"id":"Q02","present":true,"video_id":"V2","time_s":17.5,"reason":"White bus crossing foreground."},
+  {"id":"Q04","present":true,"video_id":"V1","time_s":23.0,"reason":"Person seated on pink bench close to windows."},
+  {"id":"Q06","present":true,"video_id":"V1","time_s":3.0,"reason":"Camouflage backpack on black bench."},
+  {"id":"Q07","present":true,"video_id":"V2","time_s":30.0,"reason":"Small red hydrant on grass near parking lot."},
+  {"id":"Q14","present":false,"reason":"Gym scene contains walking people but no rider; bicycle occurs outside in V2, not in gym V3."},
+  {"id":"Q15","present":true,"video_id":"V1","time_s":20.0,"reason":"Freestanding sign visible at lower left against pale waiting-room wall. The previous system chose a hallway instead."},
+  {"id":"Q16","present":false,"reason":"Passing bus in V2 is white and dark blue, not bright yellow."}
+]

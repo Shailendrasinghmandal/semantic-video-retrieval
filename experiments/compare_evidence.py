@@ -19,6 +19,8 @@ def main():
     parser.add_argument("--after", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True, help="Output directory")
     parser.add_argument("--rows-per-sheet", type=int, default=5)
+    parser.add_argument("--before-label", default="FROZEN BASELINE")
+    parser.add_argument("--after-label", default="REGIONAL")
     args = parser.parse_args()
     if args.rows_per_sheet < 1:
         raise ValueError("rows-per-sheet must be positive")
@@ -49,7 +51,7 @@ def main():
             query = f"{queries[i]['id']} | {queries[i]['text']}"
             for j, line in enumerate(textwrap.wrap(query, width=117)):
                 draw.text((margin+12, y+8+34*j), line, font=font(27), fill="#17263a")
-            for column, (label, result) in enumerate((("FROZEN BASELINE", before[i]), ("REGIONAL", after[i]))):
+            for column, (label, result) in enumerate(((args.before_label, before[i]), (args.after_label, after[i]))):
                 x = margin + column * (width + margin)
                 title = f"{label}: {result['status']}"
                 if result["status"] == "FOUND":
@@ -60,6 +62,10 @@ def main():
                     thumb = ImageOps.pad(frame, (width, photo_h), method=Image.Resampling.LANCZOS,
                                          color="#151c29")
                     sheet.paste(thumb, (x, y+header_h))
+                else:
+                    draw.rectangle((x, y+header_h, x+width, y+header_h+photo_h), fill="#e1e7ee")
+                    draw.text((x+35, y+header_h+photo_h//2),
+                              "No evidence frame returned", font=font(31), fill="#465363")
         dest = args.out / f"comparison_{start+1:02d}-{stop:02d}.jpg"
         sheet.save(dest, quality=90)
         print(f"Saved {dest}")

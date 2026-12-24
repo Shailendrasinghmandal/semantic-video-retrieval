@@ -1,0 +1,286 @@
+{
+  "slack": 0.005,
+  "rule": {
+    "min_score": 0.210713,
+    "max_score_drop": 0.01862,
+    "min_facet": 0.185314,
+    "max_facet_drop": 0.065502,
+    "max_color_conflict": 0.01426,
+    "max_primary_drop": 0.030727
+  },
+  "calibration": {
+    "Q02": {
+      "facets": [
+        "a large white bus passing through the foreground of a parking lot"
+      ],
+      "top": {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.341918,
+        "score_drop": 0.0,
+        "min_facet": 0.348873,
+        "facet_drop": 0.0,
+        "primary_drop": 0.0,
+        "color_conflict": 0.000204
+      },
+      "anchor": {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.341918,
+        "score_drop": 0.0,
+        "min_facet": 0.348873,
+        "facet_drop": 0.0,
+        "primary_drop": 0.0,
+        "color_conflict": 0.000204
+      },
+      "selected": {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.341918,
+        "score_drop": 0.0,
+        "min_facet": 0.348873,
+        "facet_drop": 0.0,
+        "primary_drop": 0.0,
+        "color_conflict": 0.000204
+      },
+      "candidates_remaining_by_gate": {
+        "weak_full_match": 124,
+        "too_far_from_top_rank": 13,
+        "weak_facet": 232,
+        "inconsistent_facet": 19,
+        "weak_primary_entity": 15,
+        "contradictory_color": 443
+      }
+    },
+    "Q04": {
+      "facets": [
+        "a person seated",
+        "a pink or red bench",
+        "a window"
+      ],
+      "top": {
+        "video_id": "V1",
+        "time_s": 23.0,
+        "score": 0.232381,
+        "score_drop": 0.0,
+        "min_facet": 0.190314,
+        "facet_drop": 0.060502,
+        "primary_drop": 0.002368,
+        "color_conflict": 0.0
+      },
+      "anchor": {
+        "video_id": "V1",
+        "time_s": 23.0,
+        "score": 0.232381,
+        "score_drop": 0.0,
+        "min_facet": 0.190314,
+        "facet_drop": 0.060502,
+        "primary_drop": 0.002368,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V1",
+        "time_s": 23.0,
+        "score": 0.232381,
+        "score_drop": 0.0,
+        "min_facet": 0.190314,
+        "facet_drop": 0.060502,
+        "primary_drop": 0.002368,
+        "color_conflict": 0.0
+      },
+      "candidates_remaining_by_gate": {
+        "weak_full_match": 290,
+        "too_far_from_top_rank": 235,
+        "weak_facet": 139,
+        "inconsistent_facet": 332,
+        "weak_primary_entity": 304,
+        "contradictory_color": 480
+      }
+    },
+    "Q06": {
+      "facets": [
+        "a camouflage-pattern backpack resting",
+        "a black bench"
+      ],
+      "top": {
+        "video_id": "V1",
+        "time_s": 3.0,
+        "score": 0.215713,
+        "score_drop": 0.0,
+        "min_facet": 0.194302,
+        "facet_drop": 0.019246,
+        "primary_drop": 0.019246,
+        "color_conflict": 0.0
+      },
+      "anchor": {
+        "video_id": "V1",
+        "time_s": 3.0,
+        "score": 0.215713,
+        "score_drop": 0.0,
+        "min_facet": 0.194302,
+        "facet_drop": 0.019246,
+        "primary_drop": 0.019246,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V1",
+        "time_s": 3.0,
+        "score": 0.215713,
+        "score_drop": 0.0,
+        "min_facet": 0.194302,
+        "facet_drop": 0.019246,
+        "primary_drop": 0.019246,
+        "color_conflict": 0.0
+      },
+      "candidates_remaining_by_gate": {
+        "weak_full_match": 16,
+        "too_far_from_top_rank": 70,
+        "weak_facet": 173,
+        "inconsistent_facet": 427,
+        "weak_primary_entity": 199,
+        "contradictory_color": 353
+      }
+    },
+    "Q07": {
+      "facets": [
+        "a small red fire hydrant",
+        "grass",
+        "a parking lot"
+      ],
+      "top": {
+        "video_id": "V2",
+        "time_s": 30.0,
+        "score": 0.250781,
+        "score_drop": 0.0,
+        "min_facet": 0.22504,
+        "facet_drop": 0.008645,
+        "primary_drop": 0.0,
+        "color_conflict": 0.00926
+      },
+      "anchor": {
+        "video_id": "V2",
+        "time_s": 30.0,
+        "score": 0.250781,
+        "score_drop": 0.0,
+        "min_facet": 0.22504,
+        "facet_drop": 0.008645,
+        "primary_drop": 0.0,
+        "color_conflict": 0.00926
+      },
+      "selected": {
+        "video_id": "V2",
+        "time_s": 30.0,
+        "score": 0.250781,
+        "score_drop": 0.0,
+        "min_facet": 0.22504,
+        "facet_drop": 0.008645,
+        "primary_drop": 0.0,
+        "color_conflict": 0.00926
+      },
+      "candidates_remaining_by_gate": {
+        "weak_full_match": 118,
+        "too_far_from_top_rank": 77,
+        "weak_facet": 189,
+        "inconsistent_facet": 175,
+        "weak_primary_entity": 114,
+        "contradictory_color": 235
+      }
+    },
+    "Q14": {
+      "facets": [
+        "a cyclist riding",
+        "the wooden floor of the gym"
+      ],
+      "top": {
+        "video_id": "V3",
+        "time_s": 50.5,
+        "score": 0.303574,
+        "score_drop": 0.0,
+        "min_facet": 0.200812,
+        "facet_drop": 0.048649,
+        "primary_drop": 0.048649,
+        "color_conflict": 0.0
+      },
+      "selected": null,
+      "candidates_remaining_by_gate": {
+        "weak_full_match": 345,
+        "too_far_from_top_rank": 31,
+        "weak_facet": 141,
+        "inconsistent_facet": 31,
+        "weak_primary_entity": 15,
+        "contradictory_color": 480
+      }
+    },
+    "Q15": {
+      "facets": [
+        "the small freestanding sign",
+        "a slim black pole",
+        "the pale wall",
+        "the waiting room"
+      ],
+      "top": {
+        "video_id": "V4",
+        "time_s": 50.0,
+        "score": 0.264243,
+        "score_drop": 0.0,
+        "min_facet": 0.223275,
+        "facet_drop": 0.0099,
+        "primary_drop": 0.001527,
+        "color_conflict": 0.02238
+      },
+      "anchor": {
+        "video_id": "V1",
+        "time_s": 20.0,
+        "score": 0.250623,
+        "score_drop": 0.01362,
+        "min_facet": 0.199075,
+        "facet_drop": 0.053735,
+        "primary_drop": 0.025727,
+        "color_conflict": 0.002823
+      },
+      "selected": {
+        "video_id": "V1",
+        "time_s": 49.0,
+        "score": 0.255077,
+        "score_drop": 0.009165,
+        "min_facet": 0.20163,
+        "facet_drop": 0.057484,
+        "primary_drop": 0.020313,
+        "color_conflict": 0.005208
+      },
+      "candidates_remaining_by_gate": {
+        "weak_full_match": 267,
+        "too_far_from_top_rank": 177,
+        "weak_facet": 477,
+        "inconsistent_facet": 364,
+        "weak_primary_entity": 396,
+        "contradictory_color": 264
+      }
+    },
+    "Q16": {
+      "facets": [
+        "a bright yellow school bus driving",
+        "the parked cars"
+      ],
+      "top": {
+        "video_id": "V2",
+        "time_s": 15.5,
+        "score": 0.299013,
+        "score_drop": 0.0,
+        "min_facet": 0.262935,
+        "facet_drop": 0.003244,
+        "primary_drop": 0.003244,
+        "color_conflict": 0.028824
+      },
+      "selected": null,
+      "candidates_remaining_by_gate": {
+        "weak_full_match": 120,
+        "too_far_from_top_rank": 13,
+        "weak_facet": 240,
+        "inconsistent_facet": 124,
+        "weak_primary_entity": 59,
+        "contradictory_color": 4
+      }
+    }
+  }
+}

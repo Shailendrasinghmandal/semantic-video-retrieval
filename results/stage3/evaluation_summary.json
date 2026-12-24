@@ -1,0 +1,111 @@
+{
+  "all": {
+    "frozen": {
+      "queries": 20,
+      "present": 16,
+      "absent": 4,
+      "found_present": 16,
+      "found_absent": 4,
+      "not_found_present": 0,
+      "not_found_absent": 0,
+      "clear_evidence": 7,
+      "plausible_evidence": 2,
+      "wrong_found_present": 7
+    },
+    "verified": {
+      "queries": 20,
+      "present": 16,
+      "absent": 4,
+      "found_present": 13,
+      "found_absent": 0,
+      "not_found_present": 3,
+      "not_found_absent": 4,
+      "clear_evidence": 6,
+      "plausible_evidence": 2,
+      "wrong_found_present": 5
+    },
+    "score_only_gate": {
+      "threshold": 0.210713,
+      "rejected_absent": 1,
+      "rejected_present": 0
+    },
+    "previous_clear_lost": [
+      "Q08",
+      "Q17"
+    ],
+    "clear_recovered": [
+      "Q15"
+    ]
+  },
+  "calibration": {
+    "frozen": {
+      "queries": 7,
+      "present": 5,
+      "absent": 2,
+      "found_present": 5,
+      "found_absent": 2,
+      "not_found_present": 0,
+      "not_found_absent": 0,
+      "clear_evidence": 4,
+      "plausible_evidence": 0,
+      "wrong_found_present": 1
+    },
+    "verified": {
+      "queries": 7,
+      "present": 5,
+      "absent": 2,
+      "found_present": 5,
+      "found_absent": 0,
+      "not_found_present": 0,
+      "not_found_absent": 2,
+      "clear_evidence": 5,
+      "plausible_evidence": 0,
+      "wrong_found_present": 0
+    },
+    "score_only_gate": {
+      "threshold": 0.210713,
+      "rejected_absent": 0,
+      "rejected_present": 0
+    },
+    "previous_clear_lost": [],
+    "clear_recovered": [
+      "Q15"
+    ]
+  },
+  "held_out_from_stage3_tuning": {
+    "frozen": {
+      "queries": 13,
+      "present": 11,
+      "absent": 2,
+      "found_present": 11,
+      "found_absent": 2,
+      "not_found_present": 0,
+      "not_found_absent": 0,
+      "clear_evidence": 3,
+      "plausible_evidence": 2,
+      "wrong_found_present": 6
+    },
+    "verified": {
+      "queries": 13,
+      "present": 11,
+      "absent": 2,
+      "found_present": 8,
+      "found_absent": 0,
+      "not_found_present": 3,
+      "not_found_absent": 2,
+      "clear_evidence": 1,
+      "plausible_evidence": 2,
+      "wrong_found_present": 5
+    },
+    "score_only_gate": {
+      "threshold": 0.210713,
+      "rejected_absent": 1,
+      "rejected_present": 0
+    },
+    "previous_clear_lost": [
+      "Q08",
+      "Q17"
+    ],
+    "clear_recovered": []
+  }
+}

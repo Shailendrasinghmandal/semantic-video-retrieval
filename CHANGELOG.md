@@ -10,3 +10,9 @@
 - Added six overlapping crop views, aligned regional index, region score fusion and descriptive text ensemble.
 - Saved raw, selected, exploratory attribute and motion-crop comparisons; documented negative results and prior-query regressions.
 - Added side-by-side top-1 evidence generation and ten total automated engineering tests.
+
+## Checkpoint 3
+- Froze and ran the checkpoint-2 ranker on all 20 combined queries before changing search.
+- Added generic facet, leading-entity and alternate-color evidence verification with calibrated gates and exact NOT_FOUND output.
+- Kept the original index schema and non-rejecting modes; saved the calibration split, initial and final configurations, evaluation and timing.
+- Added six verification tests (16 total) and paired evidence for the 20 queries.

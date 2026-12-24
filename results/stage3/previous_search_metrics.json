@@ -1,0 +1,231 @@
+{
+  "device": "cpu",
+  "device_name": "CPU",
+  "query_count": 20,
+  "index_frames": 480,
+  "crop_embeddings": 1440,
+  "region_weight": 0.35,
+  "prompt_mode": "ensemble",
+  "warm_query_latency_ms": [
+    525.551,
+    764.508,
+    470.606,
+    591.675,
+    383.843,
+    372.532,
+    347.105,
+    337.566,
+    1101.706,
+    1101.249,
+    703.011,
+    336.496,
+    565.347,
+    320.247,
+    319.788,
+    447.91,
+    295.481,
+    247.077,
+    254.85,
+    282.475
+  ],
+  "median_warm_query_latency_ms": 378.187,
+  "mean_warm_query_latency_ms": 488.451,
+  "timing_scope": "text encoding, global+regional exact cosine scans, fusion and result assembly; excludes startup, warmup, index/file I/O and visualization",
+  "selected_frame_scores": [
+    {
+      "id": "Q01",
+      "global_cosine": 0.281336,
+      "best_regional_cosine": 0.248281,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q02",
+      "global_cosine": 0.341918,
+      "best_regional_cosine": null,
+      "best_crop_xyxy_normalized": null
+    },
+    {
+      "id": "Q03",
+      "global_cosine": 0.281273,
+      "best_regional_cosine": 0.310586,
+      "best_crop_xyxy_normalized": [
+        0.0,
+        0.33999999999999997,
+        0.44,
+        1.0
+      ]
+    },
+    {
+      "id": "Q04",
+      "global_cosine": 0.2244,
+      "best_regional_cosine": 0.247204,
+      "best_crop_xyxy_normalized": [
+        0.0,
+        0.33999999999999997,
+        0.44,
+        1.0
+      ]
+    },
+    {
+      "id": "Q05",
+      "global_cosine": 0.252252,
+      "best_regional_cosine": null,
+      "best_crop_xyxy_normalized": null
+    },
+    {
+      "id": "Q06",
+      "global_cosine": 0.186412,
+      "best_regional_cosine": 0.270129,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q07",
+      "global_cosine": 0.24236,
+      "best_regional_cosine": 0.266419,
+      "best_crop_xyxy_normalized": [
+        0.56,
+        0.33999999999999997,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "Q08",
+      "global_cosine": 0.246943,
+      "best_regional_cosine": 0.287427,
+      "best_crop_xyxy_normalized": [
+        0.0,
+        0.33999999999999997,
+        0.44,
+        1.0
+      ]
+    },
+    {
+      "id": "Q09",
+      "global_cosine": 0.253843,
+      "best_regional_cosine": 0.306557,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q10",
+      "global_cosine": 0.325165,
+      "best_regional_cosine": 0.327105,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q11",
+      "global_cosine": 0.236691,
+      "best_regional_cosine": 0.291303,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q12",
+      "global_cosine": 0.282025,
+      "best_regional_cosine": 0.308445,
+      "best_crop_xyxy_normalized": [
+        0.0,
+        0.33999999999999997,
+        0.44,
+        1.0
+      ]
+    },
+    {
+      "id": "Q13",
+      "global_cosine": 0.284262,
+      "best_regional_cosine": 0.298254,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q14",
+      "global_cosine": 0.303574,
+      "best_regional_cosine": null,
+      "best_crop_xyxy_normalized": null
+    },
+    {
+      "id": "Q15",
+      "global_cosine": 0.262063,
+      "best_regional_cosine": 0.26829,
+      "best_crop_xyxy_normalized": [
+        0.0,
+        0.0,
+        0.44,
+        0.66
+      ]
+    },
+    {
+      "id": "Q16",
+      "global_cosine": 0.299013,
+      "best_regional_cosine": null,
+      "best_crop_xyxy_normalized": null
+    },
+    {
+      "id": "Q17",
+      "global_cosine": 0.19561,
+      "best_regional_cosine": 0.257717,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q18",
+      "global_cosine": 0.289492,
+      "best_regional_cosine": null,
+      "best_crop_xyxy_normalized": null
+    },
+    {
+      "id": "Q19",
+      "global_cosine": 0.242988,
+      "best_regional_cosine": 0.263188,
+      "best_crop_xyxy_normalized": [
+        0.28,
+        0.33999999999999997,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "id": "Q20",
+      "global_cosine": 0.181611,
+      "best_regional_cosine": 0.247171,
+      "best_crop_xyxy_normalized": [
+        0.0,
+        0.33999999999999997,
+        0.44,
+        1.0
+      ]
+    }
+  ]
+}
