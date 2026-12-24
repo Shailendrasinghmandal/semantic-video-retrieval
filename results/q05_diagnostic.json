@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "top_frame": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.238538
+    },
+    "inspection_scores": [
+      {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.238538
+      },
+      {
+        "video_id": "V2",
+        "time_s": 35.0,
+        "score": 0.209059
+      },
+      {
+        "video_id": "V2",
+        "time_s": 50.0,
+        "score": 0.20109
+      },
+      {
+        "video_id": "V2",
+        "time_s": 55.0,
+        "score": 0.215372
+      }
+    ]
+  },
+  {
+    "text": "A pedestrian walking across the foreground of a parking lot.",
+    "top_frame": {
+      "video_id": "V2",
+      "time_s": 52.0,
+      "score": 0.306136
+    },
+    "inspection_scores": [
+      {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.261395
+      },
+      {
+        "video_id": "V2",
+        "time_s": 35.0,
+        "score": 0.263251
+      },
+      {
+        "video_id": "V2",
+        "time_s": 50.0,
+        "score": 0.266658
+      },
+      {
+        "video_id": "V2",
+        "time_s": 55.0,
+        "score": 0.288033
+      }
+    ]
+  },
+  {
+    "text": "A large white bus passing through a parking lot.",
+    "top_frame": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.348875
+    },
+    "inspection_scores": [
+      {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.348875
+      },
+      {
+        "video_id": "V2",
+        "time_s": 35.0,
+        "score": 0.259937
+      },
+      {
+        "video_id": "V2",
+        "time_s": 50.0,
+        "score": 0.267887
+      },
+      {
+        "video_id": "V2",
+        "time_s": 55.0,
+        "score": 0.273542
+      }
+    ]
+  }
+]

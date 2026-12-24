@@ -1,0 +1,30 @@
+# Footage and private inputs (do not add with -f)
+videos/
+data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.zip
+# Generated index and model weights
+index/
+index_*/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+.cache/
+# Environments and secrets
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+*.pem
+*.key

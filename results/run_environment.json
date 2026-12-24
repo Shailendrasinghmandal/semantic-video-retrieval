@@ -1,0 +1,15 @@
+{
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "transformers": "4.49.0",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "pyav": "16.1.0",
+  "cpu": "AMD EPYC 9V74 80-Core Processor (shared execution environment)",
+  "pytorch_threads": 6,
+  "device": "cpu",
+  "index_args": "--fps 2 --batch-size 16 --device cpu --threads 6",
+  "search_args": "--device cpu --threads 6",
+  "first_model_load_s": 102.00,
+  "note": "First model load included downloading pretrained files; not included in indexing or warm-query latency. Timing is machine-specific."
+}

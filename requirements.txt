@@ -1,0 +1,6 @@
+# Python 3.10–3.12. Install CUDA-specific torch first if desired.
+torch==2.6.0
+transformers==4.49.0
+av>=13,<17
+numpy>=1.26,<3
+Pillow>=10.4,<14
