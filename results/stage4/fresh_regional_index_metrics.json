@@ -1,0 +1,29 @@
+{
+  "device": "cpu",
+  "device_name": "CPU",
+  "encoder": {
+    "model_id": "openai/clip-vit-base-patch32",
+    "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "preprocessing": "letterbox-224-rgb-clip-mean-v1",
+    "embedding_dtype": "float32"
+  },
+  "baseline_reused": false,
+  "global_frames": 480,
+  "regional_frames": 240,
+  "crops_per_regional_frame": 6,
+  "crop_embeddings": 1440,
+  "global_sample_fps": 2.0,
+  "regional_sample_fps_approx": 1.0,
+  "global_batch_size": 16,
+  "regional_batch_size": 24,
+  "region_weight": 0.65,
+  "global_indexing_time_s": 164.4496,
+  "regional_pass_time_s": 259.7169,
+  "combined_indexing_time_s": 424.1665,
+  "global_index_size_bytes": 1011235,
+  "additional_index_bytes": 2952082,
+  "combined_index_size_bytes": 3963317,
+  "global_embedding_bytes": 983040,
+  "regional_embedding_bytes": 2949120,
+  "timing_scope": "sum of measured global pass and additional regional pass (decode, crop, encode, write); excludes model loading, reuse/copy and final metrics write"
+}

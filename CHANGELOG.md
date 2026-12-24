@@ -16,3 +16,9 @@
 - Added generic facet, leading-entity and alternate-color evidence verification with calibrated gates and exact NOT_FOUND output.
 - Kept the original index schema and non-rejecting modes; saved the calibration split, initial and final configurations, evaluation and timing.
 - Added six verification tests (16 total) and paired evidence for the 20 queries.
+
+## Checkpoint 4
+- Combined all 24 official public queries; retained checkpoints 1–3.
+- Added deterministic before/after event parsing, ordered within-clip anchor constraints and target timestamp selection.
+- Added bounded in-process batch text-embedding LRU; no cached answers, no change to index schema.
+- Added reproducible cold/three-pass benchmark and chronological evidence visualization, plus seven automated tests (23 total).

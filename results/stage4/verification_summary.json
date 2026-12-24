@@ -1,0 +1,37 @@
+{
+  "query_count": 24,
+  "matches_official_all_public": true,
+  "default_cli_answers_byte_identical": true,
+  "cached_uncached_answers_byte_identical": true,
+  "non_temporal_records_identical_to_stage3": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20",
+    "Q21"
+  ],
+  "correct_absence_status_preserved": [
+    "Q14",
+    "Q16",
+    "Q18",
+    "Q20"
+  ],
+  "found": 17,
+  "not_found": 7,
+  "answers_sha256": "a03a75531b5d47aeb52d2b3ea4243cd465b8e187c5873a9ad6196cc09b82d0e5"
+}

@@ -1,0 +1,27 @@
+{
+  "embeddings.npy": {
+    "identical_to_stage2": true,
+    "sha256": "308a9cc67d95ec75147df7982380a7759f714eccedd8bc6f909a69b5c2d40eb7",
+    "bytes": 983168
+  },
+  "metadata.json": {
+    "identical_to_stage2": true,
+    "sha256": "37081f0595308d9f0cfe46023e619ec0b78b932a4159457fbb573c7d28ee25be",
+    "bytes": 28067
+  },
+  "region_embeddings.npy": {
+    "identical_to_stage2": true,
+    "sha256": "829adecf0a3d4e4c03ea3a1b717e3086936db323b32fbb7c73ca9c7a2ca301ae",
+    "bytes": 2949248
+  },
+  "region_rows.npy": {
+    "identical_to_stage2": true,
+    "sha256": "71540304ad8da99ad232ed0071442ae7d68eaa6698aa41e035656096552dc883",
+    "bytes": 2048
+  },
+  "regions.json": {
+    "identical_to_stage2": true,
+    "sha256": "c79fa6c1ceda1ea316bd70fd61e4ecf1f386fa91e2690ebfde05091395c73eae",
+    "bytes": 786
+  }
+}

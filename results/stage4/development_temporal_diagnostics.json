@@ -1,0 +1,191 @@
+{
+  "device": "cpu",
+  "device_name": "CPU",
+  "query_count": 4,
+  "index_frames": 480,
+  "crop_embeddings": 1440,
+  "region_weight": 0.35,
+  "rule": {
+    "min_score": 0.210713,
+    "max_score_drop": 0.01862,
+    "min_facet": 0.185314,
+    "max_facet_drop": 0.065502,
+    "max_color_conflict": 0.01426,
+    "max_primary_drop": 0.030727
+  },
+  "temporal_parameters": {
+    "min_gap_s": 1.0,
+    "anchor_drop": 0.035,
+    "state_change_min": 0.02,
+    "target_weight": 0.8,
+    "target_score_min": 0.185314,
+    "target_drop": 0.065502
+  },
+  "warm_query_latency_ms": [
+    320.731,
+    311.46,
+    248.546,
+    659.875
+  ],
+  "median_warm_query_latency_ms": 316.096,
+  "timing_scope": "text encoding/cache lookup, similarities, verification, event ordering and output assembly; excludes model/index load and JSON writes",
+  "diagnostics": [
+    {
+      "id": "Q05",
+      "method": "temporal",
+      "plan": {
+        "target": "a pedestrian walking left across the foreground",
+        "relation": "after",
+        "anchors": [
+          "the bus",
+          "bicycle"
+        ],
+        "require_anchor_change": true
+      },
+      "target_only_top": {
+        "video_id": "V2",
+        "time_s": 49.0,
+        "score": 0.262631
+      },
+      "target_threshold": 0.197129,
+      "anchor_thresholds": [
+        0.245377,
+        0.203128
+      ],
+      "eligible_targets": 55,
+      "selected": {
+        "video_id": "V2",
+        "time_s": 49.0,
+        "target_score": 0.262631,
+        "order_score": 0.261955,
+        "anchors": [
+          {
+            "text": "the bus",
+            "video_id": "V2",
+            "time_s": 17.5,
+            "score": 0.280377,
+            "score_at_target": 0.224984
+          },
+          {
+            "text": "bicycle",
+            "video_id": "V2",
+            "time_s": 30.5,
+            "score": 0.238128,
+            "score_at_target": 0.212036
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q22",
+      "method": "temporal",
+      "plan": {
+        "target": "the bus crossing in front of the orange lift",
+        "relation": "before",
+        "anchors": [
+          "the cyclist"
+        ],
+        "require_anchor_change": true
+      },
+      "target_only_top": {
+        "video_id": "V2",
+        "time_s": 16.5,
+        "score": 0.271365
+      },
+      "target_threshold": 0.205863,
+      "anchor_thresholds": [
+        0.212409
+      ],
+      "eligible_targets": 91,
+      "selected": {
+        "video_id": "V2",
+        "time_s": 16.5,
+        "target_score": 0.271365,
+        "order_score": 0.266574,
+        "anchors": [
+          {
+            "text": "the cyclist",
+            "video_id": "V2",
+            "time_s": 30.5,
+            "score": 0.247409,
+            "score_at_target": 0.202906
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q23",
+      "method": "temporal",
+      "plan": {
+        "target": "the customer upright again with the bag on their shoulder at the snack table",
+        "relation": "after",
+        "anchors": [
+          "a person bending down over a black bag"
+        ],
+        "require_anchor_change": true
+      },
+      "target_only_top": {
+        "video_id": "V4",
+        "time_s": 48.0,
+        "score": 0.227687
+      },
+      "target_threshold": 0.185314,
+      "anchor_thresholds": [
+        0.202624
+      ],
+      "eligible_targets": 90,
+      "selected": {
+        "video_id": "V4",
+        "time_s": 53.5,
+        "target_score": 0.221106,
+        "order_score": 0.222825,
+        "anchors": [
+          {
+            "text": "a person bending down over a black bag",
+            "video_id": "V4",
+            "time_s": 34.0,
+            "score": 0.229705,
+            "score_at_target": 0.20818
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q24",
+      "method": "temporal",
+      "plan": {
+        "target": "the dark-clothed person walking left across the open gym floor toward the drinks table",
+        "relation": "after",
+        "anchors": [
+          "someone in light blue at the drinks table"
+        ],
+        "require_anchor_change": false
+      },
+      "target_only_top": {
+        "video_id": "V3",
+        "time_s": 56.0,
+        "score": 0.291129
+      },
+      "target_threshold": 0.225627,
+      "anchor_thresholds": [
+        0.187369
+      ],
+      "eligible_targets": 303,
+      "selected": {
+        "video_id": "V3",
+        "time_s": 56.0,
+        "target_score": 0.291129,
+        "order_score": 0.273041,
+        "anchors": [
+          {
+            "text": "someone in light blue at the drinks table",
+            "video_id": "V3",
+            "time_s": 35.0,
+            "score": 0.200686,
+            "score_at_target": 0.193139
+          }
+        ]
+      }
+    }
+  ]
+}

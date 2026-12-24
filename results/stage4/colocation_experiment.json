@@ -1,0 +1,157 @@
+{
+  "blend": 0.35,
+  "results": [
+    {
+      "id": "Q05",
+      "original": {
+        "target": {
+          "video_id": "V2",
+          "time_s": 49.0,
+          "score": 0.261955
+        },
+        "anchors": [
+          {
+            "video_id": "V2",
+            "time_s": 17.5,
+            "text": "the bus",
+            "score": 0.280377
+          },
+          {
+            "video_id": "V2",
+            "time_s": 30.5,
+            "text": "bicycle",
+            "score": 0.238128
+          }
+        ],
+        "eligible": 55
+      },
+      "colocation": {
+        "target": {
+          "video_id": "V2",
+          "time_s": 49.0,
+          "score": 0.261955
+        },
+        "anchors": [
+          {
+            "video_id": "V2",
+            "time_s": 17.5,
+            "text": "the bus",
+            "score": 0.280377
+          },
+          {
+            "video_id": "V2",
+            "time_s": 30.5,
+            "text": "bicycle",
+            "score": 0.238128
+          }
+        ],
+        "eligible": 55
+      }
+    },
+    {
+      "id": "Q22",
+      "original": {
+        "target": {
+          "video_id": "V2",
+          "time_s": 16.5,
+          "score": 0.266574
+        },
+        "anchors": [
+          {
+            "video_id": "V2",
+            "time_s": 30.5,
+            "text": "the cyclist",
+            "score": 0.247409
+          }
+        ],
+        "eligible": 91
+      },
+      "colocation": {
+        "target": {
+          "video_id": "V2",
+          "time_s": 16.5,
+          "score": 0.246871
+        },
+        "anchors": [
+          {
+            "video_id": "V2",
+            "time_s": 30.5,
+            "text": "the cyclist",
+            "score": 0.247409
+          }
+        ],
+        "eligible": 91
+      }
+    },
+    {
+      "id": "Q23",
+      "original": {
+        "target": {
+          "video_id": "V4",
+          "time_s": 53.5,
+          "score": 0.222825
+        },
+        "anchors": [
+          {
+            "video_id": "V4",
+            "time_s": 34.0,
+            "text": "a person bending down over a black bag",
+            "score": 0.229705
+          }
+        ],
+        "eligible": 90
+      },
+      "colocation": {
+        "target": {
+          "video_id": "V4",
+          "time_s": 53.5,
+          "score": 0.216909
+        },
+        "anchors": [
+          {
+            "video_id": "V4",
+            "time_s": 34.0,
+            "text": "a person bending down over a black bag",
+            "score": 0.229705
+          }
+        ],
+        "eligible": 53
+      }
+    },
+    {
+      "id": "Q24",
+      "original": {
+        "target": {
+          "video_id": "V3",
+          "time_s": 56.0,
+          "score": 0.273041
+        },
+        "anchors": [
+          {
+            "video_id": "V3",
+            "time_s": 35.0,
+            "text": "someone in light blue at the drinks table",
+            "score": 0.200686
+          }
+        ],
+        "eligible": 303
+      },
+      "colocation": {
+        "target": {
+          "video_id": "V3",
+          "time_s": 56.0,
+          "score": 0.273131
+        },
+        "anchors": [
+          {
+            "video_id": "V3",
+            "time_s": 35.0,
+            "text": "someone in light blue at the drinks table",
+            "score": 0.201138
+          }
+        ],
+        "eligible": 303
+      }
+    }
+  ]
+}

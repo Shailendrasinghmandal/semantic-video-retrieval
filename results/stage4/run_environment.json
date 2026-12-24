@@ -1,0 +1,22 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpus_visible": 9,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "torch_threads": 6,
+  "openblas_threads": 1,
+  "omp_threads": 6,
+  "fresh_index_file_bytes_including_metrics": 3965085,
+  "data_index_bytes": 3963317,
+  "image_resolution_policy": "letterbox 224x224 for full frame and regional crop",
+  "full_frame_fps": 2,
+  "region_stride_global_frames": 2,
+  "regional_fps": 1,
+  "source_video_count": 4,
+  "global_frames": 480,
+  "regional_frames": 240,
+  "crop_embeddings": 1440,
+  "model_download_and_ready_time_s": 109.08,
+  "model_load_note": "Model cache restored in the new environment; subsequent cold search benchmarks use already downloaded pinned weights. Model download time excluded from build/search benchmark.",
+  "timing_environment_note": "Shared CPU; small diagnostic inference and evidence rendering overlapped part of the fresh indexing pass. All repeated search benchmark modes were run sequentially on the same completed index, source videos hidden. No indexing speedup claimed."
+}

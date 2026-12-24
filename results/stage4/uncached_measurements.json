@@ -1,0 +1,1354 @@
+{
+  "mode": "temporal-uncached",
+  "device": "cpu",
+  "torch_threads": 6,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "openblas_threads": "1",
+  "omp_threads": "6",
+  "index_frames": 480,
+  "crop_embeddings": 1440,
+  "index_bytes": 3963317,
+  "index_build_time_s": 424.1665,
+  "index_resolution": 224,
+  "global_sample_fps": 2.0,
+  "queries_per_pass": 24,
+  "warmup_passes": 1,
+  "measured_passes": 3,
+  "cold_start_s": 10.0782,
+  "model_load_s": 8.6276,
+  "cold_first_query_ms": 1020.268,
+  "cold_first_id": "Q01",
+  "warmup_pass": {
+    "median_ms": 232.417,
+    "p95_ms": 499.563,
+    "mean_ms": 281.792,
+    "query_latency_ms": [
+      {
+        "id": "Q01",
+        "latency_ms": 231.875
+      },
+      {
+        "id": "Q02",
+        "latency_ms": 483.076
+      },
+      {
+        "id": "Q03",
+        "latency_ms": 232.959
+      },
+      {
+        "id": "Q04",
+        "latency_ms": 342.317
+      },
+      {
+        "id": "Q05",
+        "latency_ms": 157.906
+      },
+      {
+        "id": "Q06",
+        "latency_ms": 298.682
+      },
+      {
+        "id": "Q07",
+        "latency_ms": 196.502
+      },
+      {
+        "id": "Q08",
+        "latency_ms": 69.526
+      },
+      {
+        "id": "Q09",
+        "latency_ms": 84.34
+      },
+      {
+        "id": "Q10",
+        "latency_ms": 192.025
+      },
+      {
+        "id": "Q11",
+        "latency_ms": 87.911
+      },
+      {
+        "id": "Q12",
+        "latency_ms": 119.161
+      },
+      {
+        "id": "Q13",
+        "latency_ms": 116.426
+      },
+      {
+        "id": "Q14",
+        "latency_ms": 207.76
+      },
+      {
+        "id": "Q15",
+        "latency_ms": 486.202
+      },
+      {
+        "id": "Q16",
+        "latency_ms": 219.132
+      },
+      {
+        "id": "Q17",
+        "latency_ms": 451.43
+      },
+      {
+        "id": "Q18",
+        "latency_ms": 313.924
+      },
+      {
+        "id": "Q19",
+        "latency_ms": 178.039
+      },
+      {
+        "id": "Q20",
+        "latency_ms": 501.921
+      },
+      {
+        "id": "Q21",
+        "latency_ms": 930.572
+      },
+      {
+        "id": "Q22",
+        "latency_ms": 390.498
+      },
+      {
+        "id": "Q23",
+        "latency_ms": 234.743
+      },
+      {
+        "id": "Q24",
+        "latency_ms": 236.089
+      }
+    ]
+  },
+  "warm": {
+    "median_ms": 145.862,
+    "p95_ms": 522.739,
+    "mean_ms": 197.393
+  },
+  "passes": [
+    {
+      "pass": 1,
+      "median_ms": 249.328,
+      "p95_ms": 512.583,
+      "mean_ms": 256.957,
+      "query_latency_ms": [
+        {
+          "id": "Q01",
+          "latency_ms": 283.648
+        },
+        {
+          "id": "Q02",
+          "latency_ms": 533.532
+        },
+        {
+          "id": "Q03",
+          "latency_ms": 263.297
+        },
+        {
+          "id": "Q04",
+          "latency_ms": 287.441
+        },
+        {
+          "id": "Q05",
+          "latency_ms": 109.595
+        },
+        {
+          "id": "Q06",
+          "latency_ms": 393.483
+        },
+        {
+          "id": "Q07",
+          "latency_ms": 293.151
+        },
+        {
+          "id": "Q08",
+          "latency_ms": 358.958
+        },
+        {
+          "id": "Q09",
+          "latency_ms": 393.873
+        },
+        {
+          "id": "Q10",
+          "latency_ms": 267.793
+        },
+        {
+          "id": "Q11",
+          "latency_ms": 183.71
+        },
+        {
+          "id": "Q12",
+          "latency_ms": 298.02
+        },
+        {
+          "id": "Q13",
+          "latency_ms": 746.22
+        },
+        {
+          "id": "Q14",
+          "latency_ms": 174.576
+        },
+        {
+          "id": "Q15",
+          "latency_ms": 136.168
+        },
+        {
+          "id": "Q16",
+          "latency_ms": 185.807
+        },
+        {
+          "id": "Q17",
+          "latency_ms": 122.111
+        },
+        {
+          "id": "Q18",
+          "latency_ms": 128.653
+        },
+        {
+          "id": "Q19",
+          "latency_ms": 85.42
+        },
+        {
+          "id": "Q20",
+          "latency_ms": 225.551
+        },
+        {
+          "id": "Q21",
+          "latency_ms": 248.199
+        },
+        {
+          "id": "Q22",
+          "latency_ms": 108.769
+        },
+        {
+          "id": "Q23",
+          "latency_ms": 88.528
+        },
+        {
+          "id": "Q24",
+          "latency_ms": 250.457
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "median_ms": 269.629,
+      "p95_ms": 534.234,
+      "mean_ms": 262.449,
+      "query_latency_ms": [
+        {
+          "id": "Q01",
+          "latency_ms": 268.851
+        },
+        {
+          "id": "Q02",
+          "latency_ms": 612.438
+        },
+        {
+          "id": "Q03",
+          "latency_ms": 137.946
+        },
+        {
+          "id": "Q04",
+          "latency_ms": 107.017
+        },
+        {
+          "id": "Q05",
+          "latency_ms": 44.466
+        },
+        {
+          "id": "Q06",
+          "latency_ms": 498.228
+        },
+        {
+          "id": "Q07",
+          "latency_ms": 513.909
+        },
+        {
+          "id": "Q08",
+          "latency_ms": 280.099
+        },
+        {
+          "id": "Q09",
+          "latency_ms": 191.033
+        },
+        {
+          "id": "Q10",
+          "latency_ms": 302.671
+        },
+        {
+          "id": "Q11",
+          "latency_ms": 235.737
+        },
+        {
+          "id": "Q12",
+          "latency_ms": 318.878
+        },
+        {
+          "id": "Q13",
+          "latency_ms": 349.962
+        },
+        {
+          "id": "Q14",
+          "latency_ms": 286.906
+        },
+        {
+          "id": "Q15",
+          "latency_ms": 537.821
+        },
+        {
+          "id": "Q16",
+          "latency_ms": 262.291
+        },
+        {
+          "id": "Q17",
+          "latency_ms": 288.166
+        },
+        {
+          "id": "Q18",
+          "latency_ms": 271.397
+        },
+        {
+          "id": "Q19",
+          "latency_ms": 153.778
+        },
+        {
+          "id": "Q20",
+          "latency_ms": 270.406
+        },
+        {
+          "id": "Q21",
+          "latency_ms": 213.861
+        },
+        {
+          "id": "Q22",
+          "latency_ms": 43.601
+        },
+        {
+          "id": "Q23",
+          "latency_ms": 57.383
+        },
+        {
+          "id": "Q24",
+          "latency_ms": 51.939
+        }
+      ]
+    },
+    {
+      "pass": 3,
+      "median_ms": 75.194,
+      "p95_ms": 106.582,
+      "mean_ms": 72.774,
+      "query_latency_ms": [
+        {
+          "id": "Q01",
+          "latency_ms": 70.032
+        },
+        {
+          "id": "Q02",
+          "latency_ms": 108.785
+        },
+        {
+          "id": "Q03",
+          "latency_ms": 49.045
+        },
+        {
+          "id": "Q04",
+          "latency_ms": 81.612
+        },
+        {
+          "id": "Q05",
+          "latency_ms": 36.332
+        },
+        {
+          "id": "Q06",
+          "latency_ms": 84.528
+        },
+        {
+          "id": "Q07",
+          "latency_ms": 164.292
+        },
+        {
+          "id": "Q08",
+          "latency_ms": 67.497
+        },
+        {
+          "id": "Q09",
+          "latency_ms": 72.604
+        },
+        {
+          "id": "Q10",
+          "latency_ms": 78.794
+        },
+        {
+          "id": "Q11",
+          "latency_ms": 66.715
+        },
+        {
+          "id": "Q12",
+          "latency_ms": 94.099
+        },
+        {
+          "id": "Q13",
+          "latency_ms": 84.128
+        },
+        {
+          "id": "Q14",
+          "latency_ms": 42.036
+        },
+        {
+          "id": "Q15",
+          "latency_ms": 81.323
+        },
+        {
+          "id": "Q16",
+          "latency_ms": 80.944
+        },
+        {
+          "id": "Q17",
+          "latency_ms": 77.703
+        },
+        {
+          "id": "Q18",
+          "latency_ms": 79.112
+        },
+        {
+          "id": "Q19",
+          "latency_ms": 62.309
+        },
+        {
+          "id": "Q20",
+          "latency_ms": 92.832
+        },
+        {
+          "id": "Q21",
+          "latency_ms": 72.684
+        },
+        {
+          "id": "Q22",
+          "latency_ms": 31.152
+        },
+        {
+          "id": "Q23",
+          "latency_ms": 32.429
+        },
+        {
+          "id": "Q24",
+          "latency_ms": 35.587
+        }
+      ]
+    }
+  ],
+  "complete_four_pass_wall_s": 21.0648,
+  "cache": {
+    "enabled": false
+  },
+  "timing_scope": "Per query includes all text encoding or cache lookup, exact similarity retrieval, verification and temporal reasoning where applicable. Model/index loading and JSON writing excluded. Cold start includes model load, index validation, internal dummy warm-up and first query. Cached mode clears the text cache after cold probe; full-list warm-up populates it; no answers/scores/frames cached.",
+  "answer_determinism_all_passes": true,
+  "diagnostics": [
+    {
+      "id": "Q01",
+      "method": "stage3_verified",
+      "facets": [
+        "the indoor waiting area",
+        "several rows of benches"
+      ],
+      "original_top": {
+        "video_id": "V4",
+        "time_s": 49.0,
+        "score": 0.281336,
+        "score_drop": 0.0,
+        "min_facet": 0.248637,
+        "facet_drop": 0.015409,
+        "primary_drop": 0.002233,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V4",
+        "time_s": 49.0,
+        "score": 0.281336,
+        "score_drop": 0.0,
+        "min_facet": 0.248637,
+        "facet_drop": 0.015409,
+        "primary_drop": 0.002233,
+        "color_conflict": 0.0
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 113,
+        "too_far_from_top_rank": 244,
+        "weak_facet": 0,
+        "inconsistent_facet": 109,
+        "weak_primary_entity": 120,
+        "contradictory_color": 0
+      },
+      "frames_passing_all_gates": 236
+    },
+    {
+      "id": "Q02",
+      "method": "stage3_verified",
+      "facets": [
+        "a large white bus passing through the foreground of a parking lot"
+      ],
+      "original_top": {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.341918,
+        "score_drop": 0.0,
+        "min_facet": 0.348873,
+        "facet_drop": 0.0,
+        "primary_drop": 0.0,
+        "color_conflict": 0.000204
+      },
+      "selected": {
+        "video_id": "V2",
+        "time_s": 17.5,
+        "score": 0.341918,
+        "score_drop": 0.0,
+        "min_facet": 0.348873,
+        "facet_drop": 0.0,
+        "primary_drop": 0.0,
+        "color_conflict": 0.000204
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 356,
+        "too_far_from_top_rank": 467,
+        "weak_facet": 248,
+        "inconsistent_facet": 461,
+        "weak_primary_entity": 465,
+        "contradictory_color": 37
+      },
+      "frames_passing_all_gates": 13
+    },
+    {
+      "id": "Q03",
+      "method": "stage3_verified",
+      "facets": [
+        "someone riding a bicycle",
+        "parked cars"
+      ],
+      "original_top": {
+        "video_id": "V2",
+        "time_s": 31.0,
+        "score": 0.291533,
+        "score_drop": 0.0,
+        "min_facet": 0.26348,
+        "facet_drop": 0.00743,
+        "primary_drop": 0.0,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V2",
+        "time_s": 31.0,
+        "score": 0.291533,
+        "score_drop": 0.0,
+        "min_facet": 0.26348,
+        "facet_drop": 0.00743,
+        "primary_drop": 0.0,
+        "color_conflict": 0.0
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 360,
+        "too_far_from_top_rank": 473,
+        "weak_facet": 170,
+        "inconsistent_facet": 361,
+        "weak_primary_entity": 465,
+        "contradictory_color": 0
+      },
+      "frames_passing_all_gates": 7
+    },
+    {
+      "id": "Q04",
+      "method": "stage3_verified",
+      "facets": [
+        "a person seated",
+        "a pink or red bench",
+        "a window"
+      ],
+      "original_top": {
+        "video_id": "V1",
+        "time_s": 23.0,
+        "score": 0.232381,
+        "score_drop": 0.0,
+        "min_facet": 0.190314,
+        "facet_drop": 0.060502,
+        "primary_drop": 0.002368,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V1",
+        "time_s": 23.0,
+        "score": 0.232381,
+        "score_drop": 0.0,
+        "min_facet": 0.190314,
+        "facet_drop": 0.060502,
+        "primary_drop": 0.002368,
+        "color_conflict": 0.0
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 190,
+        "too_far_from_top_rank": 245,
+        "weak_facet": 341,
+        "inconsistent_facet": 148,
+        "weak_primary_entity": 176,
+        "contradictory_color": 0
+      },
+      "frames_passing_all_gates": 115
+    },
+    {
+      "id": "Q05",
+      "method": "temporal",
+      "plan": {
+        "target": "a pedestrian walking left across the foreground",
+        "relation": "after",
+        "anchors": [
+          "the bus",
+          "bicycle"
+        ],
+        "require_anchor_change": true
+      },
+      "target_only_top": {
+        "video_id": "V2",
+        "time_s": 49.0,
+        "score": 0.262631
+      },
+      "target_threshold": 0.197129,
+      "anchor_thresholds": [
+        0.245377,
+        0.203128
+      ],
+      "eligible_targets": 55,
+      "selected": {
+        "video_id": "V2",
+        "time_s": 49.0,
+        "target_score": 0.262631,
+        "order_score": 0.261955,
+        "anchors": [
+          {
+            "text": "the bus",
+            "video_id": "V2",
+            "time_s": 17.5,
+            "score": 0.280377,
+            "score_at_target": 0.224984
+          },
+          {
+            "text": "bicycle",
+            "video_id": "V2",
+            "time_s": 30.5,
+            "score": 0.238128,
+            "score_at_target": 0.212036
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "method": "stage3_verified",
+      "facets": [
+        "a camouflage-pattern backpack resting",
+        "a black bench"
+      ],
+      "original_top": {
+        "video_id": "V1",
+        "time_s": 3.0,
+        "score": 0.215713,
+        "score_drop": 0.0,
+        "min_facet": 0.194302,
+        "facet_drop": 0.019246,
+        "primary_drop": 0.019246,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V1",
+        "time_s": 3.0,
+        "score": 0.215713,
+        "score_drop": 0.0,
+        "min_facet": 0.194302,
+        "facet_drop": 0.019246,
+        "primary_drop": 0.019246,
+        "color_conflict": 0.0
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 464,
+        "too_far_from_top_rank": 410,
+        "weak_facet": 307,
+        "inconsistent_facet": 53,
+        "weak_primary_entity": 281,
+        "contradictory_color": 127
+      },
+      "frames_passing_all_gates": 16
+    },
+    {
+      "id": "Q07",
+      "method": "stage3_verified",
+      "facets": [
+        "a small red fire hydrant",
+        "grass",
+        "a parking lot"
+      ],
+      "original_top": {
+        "video_id": "V2",
+        "time_s": 30.0,
+        "score": 0.250781,
+        "score_drop": 0.0,
+        "min_facet": 0.22504,
+        "facet_drop": 0.008645,
+        "primary_drop": 0.0,
+        "color_conflict": 0.00926
+      },
+      "selected": {
+        "video_id": "V2",
+        "time_s": 30.0,
+        "score": 0.250781,
+        "score_drop": 0.0,
+        "min_facet": 0.22504,
+        "facet_drop": 0.008645,
+        "primary_drop": 0.0,
+        "color_conflict": 0.00926
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 362,
+        "too_far_from_top_rank": 403,
+        "weak_facet": 291,
+        "inconsistent_facet": 305,
+        "weak_primary_entity": 366,
+        "contradictory_color": 245
+      },
+      "frames_passing_all_gates": 76
+    },
+    {
+      "id": "Q08",
+      "method": "stage3_verified",
+      "facets": [
+        "the silver drink dispensers",
+        "a table",
+        "the gym bleachers"
+      ],
+      "original_top": {
+        "video_id": "V3",
+        "time_s": 20.0,
+        "score": 0.261113,
+        "score_drop": 0.0,
+        "min_facet": 0.181584,
+        "facet_drop": 0.05193,
+        "primary_drop": 0.05193,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V4",
+        "time_s": 56.0,
+        "score": 0.250059,
+        "score_drop": 0.011054,
+        "min_facet": 0.224922,
+        "facet_drop": 0.054953,
+        "primary_drop": 0.008592,
+        "color_conflict": 0.0
+      },
+      "top_rejection_reasons": [
+        "weak_facet",
+        "weak_primary_entity"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 240,
+        "too_far_from_top_rank": 361,
+        "weak_facet": 294,
+        "inconsistent_facet": 274,
+        "weak_primary_entity": 360,
+        "contradictory_color": 0
+      },
+      "frames_passing_all_gates": 30
+    },
+    {
+      "id": "Q09",
+      "method": "stage3_verified",
+      "facets": [
+        "the orange snack packets",
+        "a folding table",
+        "lockers"
+      ],
+      "original_top": {
+        "video_id": "V4",
+        "time_s": 14.0,
+        "score": 0.272293,
+        "score_drop": 0.0,
+        "min_facet": 0.236917,
+        "facet_drop": 0.013445,
+        "primary_drop": 0.0,
+        "color_conflict": 0.006003
+      },
+      "selected": {
+        "video_id": "V4",
+        "time_s": 14.0,
+        "score": 0.272293,
+        "score_drop": 0.0,
+        "min_facet": 0.236917,
+        "facet_drop": 0.013445,
+        "primary_drop": 0.0,
+        "color_conflict": 0.006003
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 350,
+        "too_far_from_top_rank": 378,
+        "weak_facet": 235,
+        "inconsistent_facet": 360,
+        "weak_primary_entity": 360,
+        "contradictory_color": 302
+      },
+      "frames_passing_all_gates": 54
+    },
+    {
+      "id": "Q10",
+      "method": "stage3_verified",
+      "facets": [
+        "a person",
+        "a red top standing",
+        "the wooden gym floor",
+        "the entire block of chairs"
+      ],
+      "original_top": {
+        "video_id": "V3",
+        "time_s": 35.0,
+        "score": 0.325844,
+        "score_drop": 0.0,
+        "min_facet": 0.194252,
+        "facet_drop": 0.048768,
+        "primary_drop": 0.048768,
+        "color_conflict": 0.004232
+      },
+      "selected": null,
+      "top_rejection_reasons": [
+        "weak_primary_entity"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 7,
+        "too_far_from_top_rank": 360,
+        "weak_facet": 215,
+        "inconsistent_facet": 389,
+        "weak_primary_entity": 280,
+        "contradictory_color": 244
+      },
+      "frames_passing_all_gates": 0
+    },
+    {
+      "id": "Q11",
+      "method": "stage3_verified",
+      "facets": [
+        "a person",
+        "a black jacket, green shoes and a high bun bending over a bag",
+        "the floor"
+      ],
+      "original_top": {
+        "video_id": "V1",
+        "time_s": 5.0,
+        "score": 0.255805,
+        "score_drop": 0.0,
+        "min_facet": 0.195044,
+        "facet_drop": 0.033908,
+        "primary_drop": 0.033908,
+        "color_conflict": 0.0
+      },
+      "selected": null,
+      "top_rejection_reasons": [
+        "weak_primary_entity"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 285,
+        "too_far_from_top_rank": 464,
+        "weak_facet": 452,
+        "inconsistent_facet": 77,
+        "weak_primary_entity": 280,
+        "contradictory_color": 0
+      },
+      "frames_passing_all_gates": 0
+    },
+    {
+      "id": "Q12",
+      "method": "stage3_verified",
+      "facets": [
+        "someone",
+        "light blue reaching",
+        "the drinks",
+        "the table",
+        "the gym bleachers"
+      ],
+      "original_top": {
+        "video_id": "V3",
+        "time_s": 38.0,
+        "score": 0.291272,
+        "score_drop": 0.0,
+        "min_facet": 0.179498,
+        "facet_drop": 0.037616,
+        "primary_drop": 0.037616,
+        "color_conflict": 0.009296
+      },
+      "selected": null,
+      "top_rejection_reasons": [
+        "weak_facet",
+        "weak_primary_entity"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 33,
+        "too_far_from_top_rank": 381,
+        "weak_facet": 360,
+        "inconsistent_facet": 246,
+        "weak_primary_entity": 175,
+        "contradictory_color": 351
+      },
+      "frames_passing_all_gates": 0
+    },
+    {
+      "id": "Q13",
+      "method": "stage3_verified",
+      "facets": [
+        "a person",
+        "a blue shirt getting up from the chair",
+        "the snack table"
+      ],
+      "original_top": {
+        "video_id": "V4",
+        "time_s": 10.0,
+        "score": 0.289159,
+        "score_drop": 0.0,
+        "min_facet": 0.239171,
+        "facet_drop": 0.007568,
+        "primary_drop": 0.003849,
+        "color_conflict": 0.007794
+      },
+      "selected": {
+        "video_id": "V4",
+        "time_s": 10.0,
+        "score": 0.289159,
+        "score_drop": 0.0,
+        "min_facet": 0.239171,
+        "facet_drop": 0.007568,
+        "primary_drop": 0.003849,
+        "color_conflict": 0.007794
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 19,
+        "too_far_from_top_rank": 362,
+        "weak_facet": 193,
+        "inconsistent_facet": 136,
+        "weak_primary_entity": 280,
+        "contradictory_color": 128
+      },
+      "frames_passing_all_gates": 71
+    },
+    {
+      "id": "Q14",
+      "method": "stage3_verified",
+      "facets": [
+        "a cyclist riding",
+        "the wooden floor of the gym"
+      ],
+      "original_top": {
+        "video_id": "V3",
+        "time_s": 50.5,
+        "score": 0.303574,
+        "score_drop": 0.0,
+        "min_facet": 0.200812,
+        "facet_drop": 0.048649,
+        "primary_drop": 0.048649,
+        "color_conflict": 0.0
+      },
+      "selected": null,
+      "top_rejection_reasons": [
+        "weak_primary_entity"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 135,
+        "too_far_from_top_rank": 449,
+        "weak_facet": 339,
+        "inconsistent_facet": 449,
+        "weak_primary_entity": 465,
+        "contradictory_color": 0
+      },
+      "frames_passing_all_gates": 0
+    },
+    {
+      "id": "Q15",
+      "method": "stage3_verified",
+      "facets": [
+        "the small freestanding sign",
+        "a slim black pole",
+        "the pale wall",
+        "the waiting room"
+      ],
+      "original_top": {
+        "video_id": "V4",
+        "time_s": 50.0,
+        "score": 0.264243,
+        "score_drop": 0.0,
+        "min_facet": 0.223275,
+        "facet_drop": 0.0099,
+        "primary_drop": 0.001527,
+        "color_conflict": 0.02238
+      },
+      "selected": {
+        "video_id": "V1",
+        "time_s": 49.0,
+        "score": 0.255077,
+        "score_drop": 0.009165,
+        "min_facet": 0.20163,
+        "facet_drop": 0.057484,
+        "primary_drop": 0.020313,
+        "color_conflict": 0.005208
+      },
+      "top_rejection_reasons": [
+        "contradictory_color"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 213,
+        "too_far_from_top_rank": 303,
+        "weak_facet": 3,
+        "inconsistent_facet": 116,
+        "weak_primary_entity": 84,
+        "contradictory_color": 216
+      },
+      "frames_passing_all_gates": 57
+    },
+    {
+      "id": "Q16",
+      "method": "stage3_verified",
+      "facets": [
+        "a bright yellow school bus driving",
+        "the parked cars"
+      ],
+      "original_top": {
+        "video_id": "V2",
+        "time_s": 15.5,
+        "score": 0.299013,
+        "score_drop": 0.0,
+        "min_facet": 0.262935,
+        "facet_drop": 0.003244,
+        "primary_drop": 0.003244,
+        "color_conflict": 0.028824
+      },
+      "selected": null,
+      "top_rejection_reasons": [
+        "contradictory_color"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 360,
+        "too_far_from_top_rank": 467,
+        "weak_facet": 240,
+        "inconsistent_facet": 356,
+        "weak_primary_entity": 421,
+        "contradictory_color": 476
+      },
+      "frames_passing_all_gates": 0
+    },
+    {
+      "id": "Q17",
+      "method": "stage3_verified",
+      "facets": [
+        "a light-colored handbag",
+        "a black bench",
+        "a seated person",
+        "a light top"
+      ],
+      "original_top": {
+        "video_id": "V1",
+        "time_s": 27.0,
+        "score": 0.217348,
+        "score_drop": 0.0,
+        "min_facet": 0.164715,
+        "facet_drop": 0.058626,
+        "primary_drop": 0.058626,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V4",
+        "time_s": 33.5,
+        "score": 0.214714,
+        "score_drop": 0.002634,
+        "min_facet": 0.211058,
+        "facet_drop": 0.015004,
+        "primary_drop": 0.002489,
+        "color_conflict": 0.014177
+      },
+      "top_rejection_reasons": [
+        "weak_facet",
+        "weak_primary_entity"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 429,
+        "too_far_from_top_rank": 300,
+        "weak_facet": 360,
+        "inconsistent_facet": 262,
+        "weak_primary_entity": 360,
+        "contradictory_color": 127
+      },
+      "frames_passing_all_gates": 1
+    },
+    {
+      "id": "Q18",
+      "method": "stage3_verified",
+      "facets": [
+        "a person",
+        "the locker-lined hallway",
+        "a bright yellow motorcycle helmet"
+      ],
+      "original_top": {
+        "video_id": "V4",
+        "time_s": 55.5,
+        "score": 0.289492,
+        "score_drop": 0.0,
+        "min_facet": 0.185712,
+        "facet_drop": 0.024245,
+        "primary_drop": 0.003975,
+        "color_conflict": 0.020789
+      },
+      "selected": null,
+      "top_rejection_reasons": [
+        "contradictory_color"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 358,
+        "too_far_from_top_rank": 371,
+        "weak_facet": 455,
+        "inconsistent_facet": 360,
+        "weak_primary_entity": 280,
+        "contradictory_color": 358
+      },
+      "frames_passing_all_gates": 0
+    },
+    {
+      "id": "Q19",
+      "method": "stage3_verified",
+      "facets": [
+        "an exchange",
+        "the snack table",
+        "the customer",
+        "dark sunglasses reaches",
+        "the seller"
+      ],
+      "original_top": {
+        "video_id": "V4",
+        "time_s": 56.0,
+        "score": 0.250058,
+        "score_drop": 0.0,
+        "min_facet": 0.217265,
+        "facet_drop": 0.006998,
+        "primary_drop": 0.00455,
+        "color_conflict": 0.0
+      },
+      "selected": {
+        "video_id": "V4",
+        "time_s": 56.0,
+        "score": 0.250058,
+        "score_drop": 0.0,
+        "min_facet": 0.217265,
+        "facet_drop": 0.006998,
+        "primary_drop": 0.00455,
+        "color_conflict": 0.0
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 305,
+        "too_far_from_top_rank": 407,
+        "weak_facet": 302,
+        "inconsistent_facet": 208,
+        "weak_primary_entity": 360,
+        "contradictory_color": 0
+      },
+      "frames_passing_all_gates": 73
+    },
+    {
+      "id": "Q20",
+      "method": "stage3_verified",
+      "facets": [
+        "a red bicycle parked",
+        "the pink bench",
+        "the waiting room"
+      ],
+      "original_top": {
+        "video_id": "V1",
+        "time_s": 10.0,
+        "score": 0.204557,
+        "score_drop": 0.0,
+        "min_facet": 0.139057,
+        "facet_drop": 0.087674,
+        "primary_drop": 0.087674,
+        "color_conflict": 0.042872
+      },
+      "selected": null,
+      "top_rejection_reasons": [
+        "weak_full_match",
+        "weak_facet",
+        "inconsistent_facet",
+        "weak_primary_entity",
+        "contradictory_color"
+      ],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 480,
+        "too_far_from_top_rank": 298,
+        "weak_facet": 480,
+        "inconsistent_facet": 457,
+        "weak_primary_entity": 454,
+        "contradictory_color": 480
+      },
+      "frames_passing_all_gates": 0
+    },
+    {
+      "id": "Q21",
+      "method": "stage3_verified",
+      "facets": [
+        "a pedestrian",
+        "dark clothes, visible",
+        "the red SUV",
+        "the same driveway"
+      ],
+      "original_top": {
+        "video_id": "V2",
+        "time_s": 49.0,
+        "score": 0.308388,
+        "score_drop": 0.0,
+        "min_facet": 0.212977,
+        "facet_drop": 0.024913,
+        "primary_drop": 0.001649,
+        "color_conflict": 0.012818
+      },
+      "selected": {
+        "video_id": "V2",
+        "time_s": 49.0,
+        "score": 0.308388,
+        "score_drop": 0.0,
+        "min_facet": 0.212977,
+        "facet_drop": 0.024913,
+        "primary_drop": 0.001649,
+        "color_conflict": 0.012818
+      },
+      "top_rejection_reasons": [],
+      "frames_rejected_per_gate": {
+        "weak_full_match": 360,
+        "too_far_from_top_rank": 457,
+        "weak_facet": 227,
+        "inconsistent_facet": 254,
+        "weak_primary_entity": 354,
+        "contradictory_color": 255
+      },
+      "frames_passing_all_gates": 22
+    },
+    {
+      "id": "Q22",
+      "method": "temporal",
+      "plan": {
+        "target": "the bus crossing in front of the orange lift",
+        "relation": "before",
+        "anchors": [
+          "the cyclist"
+        ],
+        "require_anchor_change": true
+      },
+      "target_only_top": {
+        "video_id": "V2",
+        "time_s": 16.5,
+        "score": 0.271365
+      },
+      "target_threshold": 0.205863,
+      "anchor_thresholds": [
+        0.212409
+      ],
+      "eligible_targets": 91,
+      "selected": {
+        "video_id": "V2",
+        "time_s": 16.5,
+        "target_score": 0.271365,
+        "order_score": 0.266574,
+        "anchors": [
+          {
+            "text": "the cyclist",
+            "video_id": "V2",
+            "time_s": 30.5,
+            "score": 0.247409,
+            "score_at_target": 0.202906
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q23",
+      "method": "temporal",
+      "plan": {
+        "target": "the customer upright again with the bag on their shoulder at the snack table",
+        "relation": "after",
+        "anchors": [
+          "a person bending down over a black bag"
+        ],
+        "require_anchor_change": true
+      },
+      "target_only_top": {
+        "video_id": "V4",
+        "time_s": 48.0,
+        "score": 0.227687
+      },
+      "target_threshold": 0.185314,
+      "anchor_thresholds": [
+        0.202624
+      ],
+      "eligible_targets": 90,
+      "selected": {
+        "video_id": "V4",
+        "time_s": 53.5,
+        "target_score": 0.221106,
+        "order_score": 0.222825,
+        "anchors": [
+          {
+            "text": "a person bending down over a black bag",
+            "video_id": "V4",
+            "time_s": 34.0,
+            "score": 0.229705,
+            "score_at_target": 0.20818
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q24",
+      "method": "temporal",
+      "plan": {
+        "target": "the dark-clothed person walking left across the open gym floor toward the drinks table",
+        "relation": "after",
+        "anchors": [
+          "someone in light blue at the drinks table"
+        ],
+        "require_anchor_change": false
+      },
+      "target_only_top": {
+        "video_id": "V3",
+        "time_s": 56.0,
+        "score": 0.291129
+      },
+      "target_threshold": 0.225627,
+      "anchor_thresholds": [
+        0.187369
+      ],
+      "eligible_targets": 303,
+      "selected": {
+        "video_id": "V3",
+        "time_s": 56.0,
+        "target_score": 0.291129,
+        "order_score": 0.273041,
+        "anchors": [
+          {
+            "text": "someone in light blue at the drinks table",
+            "video_id": "V3",
+            "time_s": 35.0,
+            "score": 0.200686,
+            "score_at_target": 0.193139
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "encoder": {
+    "model_id": "openai/clip-vit-base-patch32",
+    "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "preprocessing": "letterbox-224-rgb-clip-mean-v1",
+    "embedding_dtype": "float32"
+  },
+  "device": "cpu",
+  "device_name": "CPU",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python_version": "3.12.16",
+  "sample_fps": 2.0,
+  "batch_size": 16,
+  "videos": 4,
+  "frames_processed": 480,
+  "frames_by_video": {
+    "V1": 120,
+    "V2": 120,
+    "V3": 120,
+    "V4": 120
+  },
+  "embedding_dimension": 512,
+  "index_size_bytes": 1011235,
+  "embedding_bytes": 983040,
+  "indexing_time_s": 164.4496,
+  "timing_scope": "video decode, sampling, image encoding and index writes; excludes model loading"
+}
