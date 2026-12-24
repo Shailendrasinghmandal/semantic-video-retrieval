@@ -9,6 +9,7 @@ from time import perf_counter
 from retrieval.contact import contact_sheet
 from retrieval.encoder import ClipEncoder
 from retrieval.index import build_index, read_queries, search_index, write_json
+from retrieval.regions import build_region_index, search_region_index, clear_regions
 
 
 def main():
@@ -19,11 +20,18 @@ def main():
     index.add_argument("--out", type=Path, required=True)
     index.add_argument("--fps", type=float, default=2.0)
     index.add_argument("--batch-size", type=int, default=16)
+    index.add_argument("--mode", choices=("baseline", "regional"), default="regional")
+    index.add_argument("--region-stride", type=int, default=2)
+    index.add_argument("--region-batch-size", type=int, default=24)
+    index.add_argument("--base-index", type=Path, help="Optional existing global index for the same unchanged footage")
     search = commands.add_parser("search", help="Search stored frame embeddings")
     search.add_argument("--index", type=Path, required=True)
     search.add_argument("--queries", type=Path, required=True)
     search.add_argument("--out", type=Path, required=True)
     search.add_argument("--metrics", type=Path)
+    search.add_argument("--mode", choices=("auto", "baseline", "regional"), default="auto")
+    search.add_argument("--region-weight", type=float)
+    search.add_argument("--prompt-mode", choices=("raw", "ensemble"), default="ensemble")
     for command in (index, search):
         command.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
         command.add_argument("--threads", type=int, default=4)
@@ -43,9 +51,26 @@ def main():
     encoder = ClipEncoder(args.device, args.threads)
     print(f"Model ready on {encoder.device} in {perf_counter() - started:.2f}s", flush=True)
     if args.command == "index":
-        metrics = build_index(args.videos, args.out, encoder, args.fps, args.batch_size)
+        if args.mode == "baseline":
+            if args.base_index is not None:
+                parser.error("--base-index is only valid for regional indexing")
+            clear_regions(args.out)
+            metrics = build_index(args.videos, args.out, encoder, args.fps, args.batch_size)
+        else:
+            metrics = build_region_index(args.videos, args.out, encoder, args.fps,
+                                         args.batch_size, args.region_stride,
+                                         args.region_batch_size, args.base_index)
     else:
-        results, metrics = search_index(args.index, read_queries(args.queries), encoder)
+        queries = read_queries(args.queries)
+        use_regions = args.mode == "regional" or (
+            args.mode == "auto" and (args.index / "regions.json").is_file()
+        )
+        if use_regions:
+            results, metrics = search_region_index(args.index, queries, encoder, args.region_weight, args.prompt_mode)
+        else:
+            if args.region_weight is not None:
+                parser.error("--region-weight requires a regional index")
+            results, metrics = search_index(args.index, queries, encoder)
         write_json(args.out, results)
         write_json(args.metrics or args.out.with_name("search_metrics.json"), metrics)
         print(json.dumps(results, indent=2))

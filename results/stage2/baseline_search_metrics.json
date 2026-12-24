@@ -1,0 +1,24 @@
+{
+  "device": "cpu",
+  "device_name": "CPU",
+  "query_count": 13,
+  "index_frames": 480,
+  "warm_query_latency_ms": [
+    229.668,
+    163.485,
+    149.704,
+    133.322,
+    163.549,
+    263.566,
+    188.841,
+    66.753,
+    63.4,
+    90.916,
+    250.235,
+    826.491,
+    311.915
+  ],
+  "median_warm_query_latency_ms": 163.549,
+  "mean_warm_query_latency_ms": 223.219,
+  "timing_scope": "text tokenization/encoding, exact cosine scan and result assembly; excludes startup, warmup, file I/O and visualization"
+}

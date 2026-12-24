@@ -1,20 +1,32 @@
 # Semantic video retrieval — AI2SEE
 
-Checkpoint 1: find a single frame across a collection using a natural-language query, with a reusable on-disk index. The baseline is zero-shot; no video-specific answers, file hashes, annotations, training or reindexing at query time.
+A zero-shot, reusable video frame search engine. Checkpoint 1 used full-frame CLIP. Checkpoint 2 adds overlapping regional views for retrieval of small objects and localized interactions. All videos are searched together; no training, hardcoded answers, dataset-specific regions, video hashes, source annotations or reindexing at query time.
+
+- **Stage 1:** [notes](results/CHECKPOINT_1_NOTES.md), [original queries](results/stage1_queries.json), [original answers](results/stage1_answers.json), [contact sheet](results/contact_sheet.jpg).
+- **Stage 2:** [pre-experiment hypothesis](results/stage2/PRE_EXPERIMENT.md), [baseline answers](results/stage2/baseline_answers.json), [regional answers](results/stage2/improved_answers.json), [comparison and evaluation](results/stage2/CHECKPOINT_2_NOTES.md).
+- [Changelog](CHANGELOG.md), [agent verification log](AGENT_LOG.md), [dataset attribution](CREDIT.txt).
 
 ## Method
 
-1. Decode each video sequentially with PyAV (FFmpeg bindings), retaining its actual presentation timestamp relative to the clip start.
-2. Sample at **2 frames/second**: at most one frame per 0.5-second grid interval, selecting the first decoded frame at or after each grid point. This balances latency/storage and short-action coverage; fast events can still be missed.
-3. Resize the full image to fit 224×224 pixels, padding the remaining space with a near-mean RGB color. Unlike a center crop, this retains both edges of surveillance footage, at the cost of reducing the useful pixel area.
-4. Use the pretrained **CLIP ViT-B/32** image encoder (Hugging Face model `openai/clip-vit-base-patch32`, revision `3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268`). The paired text encoder embeds each query as written. L2-normalize all embeddings.
-5. Save the float32 N×512 matrix and aligned video IDs/timestamps. Search computes a matrix-vector inner product (cosine similarity) against every stored frame and returns the strongest frame. Ties use the first stable index row.
+The global baseline remains unchanged:
 
-The ranking score is raw cosine similarity between unit image and text embeddings, in [-1, 1]; it is not a calibrated probability. Checkpoint 1 always returns one FOUND result per input query. It has no rejection threshold, object-specific crops or event-order constraints. These are intentionally deferred for subsequent checkpoints.
+1. Decode sequentially with PyAV, preserving actual presentation timestamps relative to each clip start.
+2. Sample at **2 FPS**, choosing the first decoded frame at or after each sampling grid point. Fast events can still be missed.
+3. Letterbox the complete frame to 224×224 pixels instead of removing the edges by center-cropping.
+4. Use pretrained **CLIP ViT-B/32** (`openai/clip-vit-base-patch32`, revision `3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268`), and L2-normalize all 512-dimensional float32 image/text vectors.
+5. Store global frame metadata and embeddings. Compute exact cosine similarities for each query; deterministic top-1 selection.
+
+### Stage 2: regional indexing and fusion
+
+- For every second globally sampled frame (approximately 1 FPS by default), generate six overlapping rectangular crops with a uniform 3×2 grid. Each covers 44% of frame width and 66% of frame height. This covers every pixel while increasing the effective size of localized objects.
+- Encode each crop with the **same** CLIP encoder and preprocessing as the baseline. Persist crop embeddings and their exact global frame row indices. No coordinates are chosen from manual labels or specific videos.
+- The selected configuration averages the normalized original query embedding with a normalized descriptive caption embedding (only a leading instruction such as “Find” or “Show” is removed), then L2-normalizes that average. Let `G` be full-frame cosine, `L` the best crop cosine for the same timestamp, and `w = 0.35`. The score is `G + w * max(0, L - G)`. A frame without regional embeddings has score `G`. There is no transfer of crop evidence between times. The initial raw-query regional experiment used `w=0.65` and is retained for comparison; it regressed a prior query.
+- The fused score remains in [-1, 1] but **is not a calibrated probability** or the original raw cosine. A high local score can improve a frame's rank; global context is retained to reduce the risk of isolated distractors. Stage 2 always returns one FOUND per query. Negation, event ordering, and explicit no-match decisions remain unresolved.
+- Two-pass design: first global indexing, then an aligned regional pass. Reusing a known same-input baseline is optional for controlled experiments. Default indexing builds both from scratch.
 
 ## Setup
 
-Use Python 3.10–3.12; tested on Python 3.12. From repository root:
+Python 3.10–3.12; tested with Python 3.12. From repository root:
 
 ```bash
 python -m venv .venv
@@ -25,52 +37,101 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-For a CPU-only PyTorch install (optional), use this before installing requirements:
+For a CPU-only PyTorch install, optionally run this before installing requirements:
 ```bash
 python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
 ```
 
-CUDA-capable devices are selected automatically if a compatible PyTorch build is installed; otherwise CPU is used. The first invocation downloads the pinned model weights from Hugging Face (roughly 600 MB, excluding dependencies). They are never checked into the repo.
+A CUDA-capable device is used automatically if a compatible PyTorch build is installed. Override with `--device cpu` or `--device cuda`. First invocation downloads the pinned model (roughly 600 MB); weights are never committed.
 
-## Reproduce checkpoint 1
+## Reproduce checkpoint 2
 
-Extract the assessment-supplied videos into a local, ignored `videos/` directory. Keep the original package, model weights, index, credentials and private logs outside public Git history. Example layout:
+Extract the supplied video clips from both packages into the local ignored directory:
+
 ```text
 videos/
   V1.mp4
   V2.mp4
+  V3.mp4
+  V4.mp4
 ```
 
-Required interface:
+The root `queries.json` combines the five earlier questions and eight new questions, in their original order. The required interface is unchanged; default indexing and search use regional fusion:
+
 ```bash
 python main.py index --videos videos --out index
 python main.py search --index index --queries queries.json --out answers.json
 ```
 
-Generate the required contact sheet (reads supplied videos for evidence only; search itself never reads video):
+Use arbitrary input paths, names and query JSON as in Stage 1. No need to store source videos for search: only the index and official model are used.
+
+### Reproduce the frozen baseline and controlled comparison
+
+The frozen Stage 1 implementation was run before modifying the code. The current baseline mode still invokes the same original functions.
+
 ```bash
-python main.py contact-sheet --videos videos --queries queries.json --answers answers.json --out results/contact_sheet.jpg
+python main.py index --videos videos --out index_baseline --mode baseline --device cpu --threads 6
+python main.py search --index index_baseline --queries queries.json --out results/stage2/baseline_answers.json --metrics results/stage2/baseline_search_metrics.json --mode baseline --device cpu --threads 6
+python main.py index --videos videos --out index_regional --base-index index_baseline --device cpu --threads 6
+python main.py search --index index_regional --queries queries.json --out answers.json --metrics results/stage2/improved_search_metrics.json --device cpu --threads 6
 ```
 
-The CLI accepts arbitrary paths, video filename stems and query text. Optional indexing controls: `--fps 2`, `--batch-size 16`, `--device cpu|cuda|auto`, `--threads 4`. For search, `--metrics results/search_metrics.json` chooses the latency report path. Index metrics are written to `index/index_metrics.json`; copy that file into `results/` for submission. Results are in the same order as input.
+`--base-index` is an explicit reuse option **only for the same unchanged video files and sampling rate**, not for unrelated input footage. It validates encoder identity, IDs and timestamps while re-indexing crops; it cannot prove image contents are unchanged. The default invocation always creates its own global index.
+
+Generate side-by-side evidence (same selected top-1 timestamps; only visualization reads videos):
+```bash
+python -m experiments.compare_evidence --videos videos --queries queries.json --before results/stage2/baseline_answers.json --after answers.json --out results/stage2
+```
+
+Optional controls: `--fps 2`, `--batch-size 16`, `--region-stride 2`, `--region-batch-size 24` and `--region-weight 0.35` (search override for experimentation), and `--prompt-mode ensemble|raw`. Use `--mode baseline` to search any global index without its regional views. `--metrics` chooses a search report path. `index/index_metrics.json` and `index/regional_index_metrics.json` report global and regional index measurements.
+
+### Optional diagnostic experiments
+
+The initial raw-text regional run is reproducible without rebuilding any index:
+
+```bash
+python main.py search --index index_regional --queries queries.json --out results/stage2/region_only_answers.json --metrics results/stage2/region_only_search_metrics.json --prompt-mode raw --region-weight 0.65 --device cpu --threads 6
+```
+
+Text and attribute ablations (not the production search path):
+
+```bash
+python -m experiments.prompt_ablation --index index_regional --queries queries.json --out results/stage2/exploratory_prompt_ablation.json --facet-out results/stage2/exploratory_facet_ablation.json --device cpu --threads 6
+```
+
+An optional motion-guided crop experiment added further compute and was not adopted. To reproduce it:
+
+```bash
+python -m pip install -r requirements-experiments.txt
+python -m experiments.motion_crops --videos videos --index index_regional --out index_motion --queries queries.json --device cpu --threads 6
+```
+
+All diagnostic outputs are development-set observations, not independently validated accuracy. The same fixed search configuration is used for every query.
+
+### Input/output
 
 Input:
 ```json
 [{"id":"example","text":"a red bus"}]
 ```
 
-Output schema (fictional example, not a prediction):
+Output (fictional example):
 ```json
 [{"id":"example","status":"FOUND","video_id":"clip-A","time_s":12.5,"score":0.285}]
 ```
 
+Exactly one record in input order per valid query. Video IDs are filename stems.
+
 ### Index artifacts
 
-- `embeddings.npy`: float32 matrix, loaded without pickle.
-- `metadata.json`: schema/model/preprocessing identifiers, sample FPS, dimensions, and one video ID/actual PTS per row.
-- `index_metrics.json`: index build measurements, excluded from reported data index size.
+- `embeddings.npy`: full-frame N×512 float32 vectors.
+- `metadata.json`: schema, model/preprocessing identifiers, sample rate and aligned frame IDs/timestamps.
+- `region_embeddings.npy`: R×6×512 float32 crop vectors.
+- `region_rows.npy`: R int64 indexes linking regional vectors back to exact frame rows.
+- `regions.json`: regional configuration and dimensions.
+- `index_metrics.json`, `regional_index_metrics.json`: measured performance (not included in reported data-index byte size).
 
-A second process checks index compatibility, shape, normalization and dtype, then searches without video decoding or image inference.
+The persisted index is validated on load (schema, encoder, shape, dtype, normalization, and region-frame alignment); NumPy loads arrays without pickle.
 
 ## Verification
 
@@ -79,11 +140,11 @@ python -m pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
-Tests use a deterministic test-only encoder and generated synthetic MP4s; they verify timestamp sampling, full-frame padding, exact ranking, custom video IDs and paths, persisted search after hiding all videos, query validation, and contact-sheet generation. They check engineering behavior, not CLIP accuracy. The real model is evaluated separately on the supplied clips; see [checkpoint notes](results/CHECKPOINT_1_NOTES.md), [answers](answers.json), and [contact sheet](results/contact_sheet.jpg).
+Ten automated tests use a deterministic test-only encoder and generated synthetic videos. Tests cover exact timestamps, padding, ranking, small-target regional boosting versus global distractors, full crop coverage, correct frame alignment and unchanged global embedding reuse, independent persisted search, fresh regional indexing without reuse, and caption-ensemble normalization and description preservation. The real pretrained model was evaluated separately on the supplied clips; see the Stage 2 comparison.
 
 ## Public submission
 
-Commit runnable code, README, queries, answers, contact sheet, measured metrics, notes, agent log, changelog, and the dataset attribution. **Do not commit footage or model weights, the local index, credentials, or the original ZIP.**
+Commit runnable code, README, queries, answers, comparison contact sheets, measured metrics, notes, agent log, changelog, and dataset attribution. **Do not commit footage, pretrained model weights, local indexes, credentials, original ZIPs or private logs.** Keep the original Stage 1 Git checkpoint.
 
 ## References
 

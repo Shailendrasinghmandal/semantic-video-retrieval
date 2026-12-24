@@ -1,0 +1,336 @@
+[
+  {
+    "id": "Q10",
+    "texts": [
+      "Show a person in a red top standing on the wooden gym floor to the left of the entire block of chairs.",
+      "a person in a red top standing on the wooden gym floor to the left of the entire block of chairs.",
+      "a person standing on the wooden gym floor to the left of the entire block of chairs.",
+      "a person with a red top"
+    ],
+    "conjunctive_mean": {
+      "video_id": "V3",
+      "time_s": 34.0,
+      "score": 0.325582,
+      "per_video_max": {
+        "V1": {
+          "time_s": 59.5,
+          "score": 0.261958
+        },
+        "V2": {
+          "time_s": 52.0,
+          "score": 0.256582
+        },
+        "V3": {
+          "time_s": 34.0,
+          "score": 0.325582
+        },
+        "V4": {
+          "time_s": 10.5,
+          "score": 0.25687
+        }
+      }
+    },
+    "conjunctive_min": {
+      "video_id": "V3",
+      "time_s": 34.0,
+      "score": 0.325582,
+      "per_video_max": {
+        "V1": {
+          "time_s": 59.5,
+          "score": 0.261958
+        },
+        "V2": {
+          "time_s": 52.0,
+          "score": 0.256582
+        },
+        "V3": {
+          "time_s": 34.0,
+          "score": 0.325582
+        },
+        "V4": {
+          "time_s": 10.5,
+          "score": 0.25687
+        }
+      }
+    },
+    "action_local": {
+      "video_id": "V3",
+      "time_s": 35.0,
+      "score": 0.32728,
+      "per_video_max": {
+        "V1": {
+          "time_s": 15.0,
+          "score": 0.265134
+        },
+        "V2": {
+          "time_s": 52.0,
+          "score": 0.256582
+        },
+        "V3": {
+          "time_s": 35.0,
+          "score": 0.32728
+        },
+        "V4": {
+          "time_s": 10.5,
+          "score": 0.25687
+        }
+      }
+    },
+    "standardized_facet": {
+      "video_id": "V3",
+      "time_s": 34.0,
+      "score": 1.875607
+    }
+  },
+  {
+    "id": "Q11",
+    "texts": [
+      "Find a person in a black jacket, green shoes and a high bun bending over a bag on the floor.",
+      "a person in a black jacket, green shoes and a high bun bending over a bag on the floor.",
+      "a person bending over a bag on the floor.",
+      "a person with a black jacket",
+      "a person with green shoes",
+      "a person with a high bun"
+    ],
+    "conjunctive_mean": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.256048,
+      "per_video_max": {
+        "V1": {
+          "time_s": 5.0,
+          "score": 0.256048
+        },
+        "V2": {
+          "time_s": 49.0,
+          "score": 0.209341
+        },
+        "V3": {
+          "time_s": 53.0,
+          "score": 0.242271
+        },
+        "V4": {
+          "time_s": 34.0,
+          "score": 0.237931
+        }
+      }
+    },
+    "conjunctive_min": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.253102,
+      "per_video_max": {
+        "V1": {
+          "time_s": 5.0,
+          "score": 0.253102
+        },
+        "V2": {
+          "time_s": 49.0,
+          "score": 0.205387
+        },
+        "V3": {
+          "time_s": 50.0,
+          "score": 0.235645
+        },
+        "V4": {
+          "time_s": 34.0,
+          "score": 0.234372
+        }
+      }
+    },
+    "action_local": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.269499,
+      "per_video_max": {
+        "V1": {
+          "time_s": 5.0,
+          "score": 0.269499
+        },
+        "V2": {
+          "time_s": 49.0,
+          "score": 0.213472
+        },
+        "V3": {
+          "time_s": 53.0,
+          "score": 0.246745
+        },
+        "V4": {
+          "time_s": 34.0,
+          "score": 0.246901
+        }
+      }
+    },
+    "standardized_facet": {
+      "video_id": "V1",
+      "time_s": 1.5,
+      "score": 2.032099
+    }
+  },
+  {
+    "id": "Q12",
+    "texts": [
+      "Find someone in light blue reaching toward the drinks on the table next to the gym bleachers.",
+      "someone in light blue reaching toward the drinks on the table next to the gym bleachers.",
+      "someone reaching toward the drinks on the table next to the gym bleachers.",
+      "a person with light blue"
+    ],
+    "conjunctive_mean": {
+      "video_id": "V3",
+      "time_s": 54.5,
+      "score": 0.28656,
+      "per_video_max": {
+        "V1": {
+          "time_s": 15.0,
+          "score": 0.229912
+        },
+        "V2": {
+          "time_s": 57.5,
+          "score": 0.23554
+        },
+        "V3": {
+          "time_s": 54.5,
+          "score": 0.28656
+        },
+        "V4": {
+          "time_s": 43.5,
+          "score": 0.252767
+        }
+      }
+    },
+    "conjunctive_min": {
+      "video_id": "V3",
+      "time_s": 54.5,
+      "score": 0.28656,
+      "per_video_max": {
+        "V1": {
+          "time_s": 15.0,
+          "score": 0.23005
+        },
+        "V2": {
+          "time_s": 57.5,
+          "score": 0.23554
+        },
+        "V3": {
+          "time_s": 54.5,
+          "score": 0.28656
+        },
+        "V4": {
+          "time_s": 43.5,
+          "score": 0.252767
+        }
+      }
+    },
+    "action_local": {
+      "video_id": "V3",
+      "time_s": 52.0,
+      "score": 0.294968,
+      "per_video_max": {
+        "V1": {
+          "time_s": 15.0,
+          "score": 0.237942
+        },
+        "V2": {
+          "time_s": 57.5,
+          "score": 0.23554
+        },
+        "V3": {
+          "time_s": 52.0,
+          "score": 0.294968
+        },
+        "V4": {
+          "time_s": 11.0,
+          "score": 0.261147
+        }
+      }
+    },
+    "standardized_facet": {
+      "video_id": "V3",
+      "time_s": 38.0,
+      "score": 2.153927
+    }
+  },
+  {
+    "id": "Q13",
+    "texts": [
+      "Find a person in a blue shirt getting up from the chair behind the snack table.",
+      "a person in a blue shirt getting up from the chair behind the snack table.",
+      "a person getting up from the chair behind the snack table.",
+      "a person with a blue shirt"
+    ],
+    "conjunctive_mean": {
+      "video_id": "V4",
+      "time_s": 48.0,
+      "score": 0.287465,
+      "per_video_max": {
+        "V1": {
+          "time_s": 15.0,
+          "score": 0.261214
+        },
+        "V2": {
+          "time_s": 52.0,
+          "score": 0.230464
+        },
+        "V3": {
+          "time_s": 35.0,
+          "score": 0.259153
+        },
+        "V4": {
+          "time_s": 48.0,
+          "score": 0.287465
+        }
+      }
+    },
+    "conjunctive_min": {
+      "video_id": "V4",
+      "time_s": 48.0,
+      "score": 0.287465,
+      "per_video_max": {
+        "V1": {
+          "time_s": 15.0,
+          "score": 0.261284
+        },
+        "V2": {
+          "time_s": 52.0,
+          "score": 0.230464
+        },
+        "V3": {
+          "time_s": 35.0,
+          "score": 0.259153
+        },
+        "V4": {
+          "time_s": 48.0,
+          "score": 0.287465
+        }
+      }
+    },
+    "action_local": {
+      "video_id": "V4",
+      "time_s": 48.0,
+      "score": 0.287465,
+      "per_video_max": {
+        "V1": {
+          "time_s": 15.0,
+          "score": 0.27207
+        },
+        "V2": {
+          "time_s": 52.0,
+          "score": 0.230464
+        },
+        "V3": {
+          "time_s": 35.0,
+          "score": 0.259153
+        },
+        "V4": {
+          "time_s": 48.0,
+          "score": 0.287465
+        }
+      }
+    },
+    "standardized_facet": {
+      "video_id": "V4",
+      "time_s": 10.0,
+      "score": 1.885922
+    }
+  }
+]

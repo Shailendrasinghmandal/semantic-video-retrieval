@@ -19,7 +19,7 @@ The original two supplied silent MP4s were processed using the unchanged pretrai
 
 Index time includes sequential decoding of source frames, sampling, preprocessing, inference, and writing vectors and metadata. The first model load took 102 seconds (included model download) and is excluded from index timing. Search loaded only the persisted index and pretrained model; both source videos were temporarily renamed out of their original location during the real search invocation. After one unrelated warmup, the reported per-query latency includes text tokenization/encoding, exact similarity scan and output assembly. It excludes model loading, index loading, output file writes and evidence visualization. Timing is machine-specific; it is not claimed as a GPU benchmark.
 
-Raw measurements: [index metrics](index_metrics.json), [search metrics](search_metrics.json), [environment](run_environment.json). Exact output: [answers.json](../answers.json). All five answer frames are included in the [contact sheet](contact_sheet.jpg).
+Raw measurements: [index metrics](index_metrics.json), [search metrics](search_metrics.json), [environment](run_environment.json). Exact output: [stage1_answers.json](stage1_answers.json). All five answer frames are included in the [contact sheet](contact_sheet.jpg).
 
 ## Visual inspection
 

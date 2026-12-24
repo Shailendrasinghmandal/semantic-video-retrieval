@@ -1,0 +1,6 @@
+{
+  "vectors": 480,
+  "time_s": 193.7264,
+  "index_bytes": 1027539,
+  "timing_scope": "two sampled video passes, motion proposals, cropping, CLIP image encoding and index writes; model startup excluded"
+}

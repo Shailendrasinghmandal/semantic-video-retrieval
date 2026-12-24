@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "transformers": "4.49.0",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "pyav": "16.1.0",
+  "cpu": "AMD EPYC 9V74 80-Core Processor (shared execution environment)",
+  "pytorch_threads": 6,
+  "device": "cpu",
+  "index_args": "--fps 2 --batch-size 16 --device cpu --threads 6",
+  "search_args": "--device cpu --threads 6",
+  "note": "Stage 2 runs reuse cached pretrained weights and exclude model startup from index/search benchmarks. CPU timing is shared-environment and machine-specific.",
+  "regional_args": "--region-stride 2 --region-batch-size 24 --device cpu --threads 6 --base-index <frozen-global-index>",
+  "scipy_for_motion_experiment": "1.17.0"
+}

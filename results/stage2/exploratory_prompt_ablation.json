@@ -1,0 +1,457 @@
+[
+  {
+    "id": "Q01",
+    "clean": "the indoor waiting area with several rows of benches.",
+    "focus": "the indoor waiting area with several rows of benches.",
+    "global_clean": {
+      "video_id": "V4",
+      "time_s": 1.0,
+      "score": 0.271411
+    },
+    "region_clean": {
+      "video_id": "V3",
+      "time_s": 7.0,
+      "score": 0.271525
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V4",
+      "time_s": 49.0,
+      "score": 0.281336
+    },
+    "mixed_action_conservative": {
+      "video_id": "V4",
+      "time_s": 1.0,
+      "score": 0.277334
+    },
+    "mixed_action_regional": {
+      "video_id": "V4",
+      "time_s": 1.0,
+      "score": 0.277334
+    },
+    "context_global_action_local": {
+      "video_id": "V4",
+      "time_s": 49.0,
+      "score": 0.281336
+    }
+  },
+  {
+    "id": "Q02",
+    "clean": "a large white bus passing through the foreground of a parking lot.",
+    "focus": "a large white bus passing through the foreground of a parking lot.",
+    "global_clean": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.349459
+    },
+    "region_clean": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.349459
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.341918
+    },
+    "mixed_action_conservative": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.34749
+    },
+    "mixed_action_regional": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.34749
+    },
+    "context_global_action_local": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.341918
+    }
+  },
+  {
+    "id": "Q03",
+    "clean": "someone riding a bicycle between parked cars.",
+    "focus": "someone riding a bicycle between parked cars.",
+    "global_clean": {
+      "video_id": "V2",
+      "time_s": 30.5,
+      "score": 0.290898
+    },
+    "region_clean": {
+      "video_id": "V2",
+      "time_s": 32.0,
+      "score": 0.299426
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V2",
+      "time_s": 31.0,
+      "score": 0.291533
+    },
+    "mixed_action_conservative": {
+      "video_id": "V2",
+      "time_s": 31.0,
+      "score": 0.291807
+    },
+    "mixed_action_regional": {
+      "video_id": "V2",
+      "time_s": 31.0,
+      "score": 0.300543
+    },
+    "context_global_action_local": {
+      "video_id": "V2",
+      "time_s": 31.0,
+      "score": 0.300424
+    }
+  },
+  {
+    "id": "Q04",
+    "clean": "a person seated on a pink or red bench near a window.",
+    "focus": "a person seated on a pink or red bench near a window.",
+    "global_clean": {
+      "video_id": "V4",
+      "time_s": 8.5,
+      "score": 0.173047
+    },
+    "region_clean": {
+      "video_id": "V1",
+      "time_s": 35.0,
+      "score": 0.205094
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V1",
+      "time_s": 23.0,
+      "score": 0.232381
+    },
+    "mixed_action_conservative": {
+      "video_id": "V1",
+      "time_s": 35.0,
+      "score": 0.21213
+    },
+    "mixed_action_regional": {
+      "video_id": "V1",
+      "time_s": 35.0,
+      "score": 0.22655
+    },
+    "context_global_action_local": {
+      "video_id": "V1",
+      "time_s": 33.0,
+      "score": 0.235387
+    }
+  },
+  {
+    "id": "Q05",
+    "clean": "a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "focus": "a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "global_clean": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.256045
+    },
+    "region_clean": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.256045
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.252252
+    },
+    "mixed_action_conservative": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.255426
+    },
+    "mixed_action_regional": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.255426
+    },
+    "context_global_action_local": {
+      "video_id": "V2",
+      "time_s": 17.5,
+      "score": 0.252252
+    }
+  },
+  {
+    "id": "Q06",
+    "clean": "a camouflage-pattern backpack resting on a black bench.",
+    "focus": "a camouflage-pattern backpack resting on a black bench.",
+    "global_clean": {
+      "video_id": "V4",
+      "time_s": 48.0,
+      "score": 0.178344
+    },
+    "region_clean": {
+      "video_id": "V1",
+      "time_s": 2.0,
+      "score": 0.236327
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V1",
+      "time_s": 3.0,
+      "score": 0.215713
+    },
+    "mixed_action_conservative": {
+      "video_id": "V1",
+      "time_s": 2.0,
+      "score": 0.212545
+    },
+    "mixed_action_regional": {
+      "video_id": "V1",
+      "time_s": 15.0,
+      "score": 0.240322
+    },
+    "context_global_action_local": {
+      "video_id": "V1",
+      "time_s": 15.0,
+      "score": 0.24194
+    }
+  },
+  {
+    "id": "Q07",
+    "clean": "a small red fire hydrant on grass at the edge of a parking lot.",
+    "focus": "a small red fire hydrant on grass at the edge of a parking lot.",
+    "global_clean": {
+      "video_id": "V2",
+      "time_s": 53.5,
+      "score": 0.248622
+    },
+    "region_clean": {
+      "video_id": "V2",
+      "time_s": 30.0,
+      "score": 0.268002
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V2",
+      "time_s": 30.0,
+      "score": 0.250781
+    },
+    "mixed_action_conservative": {
+      "video_id": "V2",
+      "time_s": 30.0,
+      "score": 0.25554
+    },
+    "mixed_action_regional": {
+      "video_id": "V2",
+      "time_s": 30.0,
+      "score": 0.263991
+    },
+    "context_global_action_local": {
+      "video_id": "V2",
+      "time_s": 30.0,
+      "score": 0.262829
+    }
+  },
+  {
+    "id": "Q08",
+    "clean": "the silver drink dispensers on a table near the gym bleachers.",
+    "focus": "the silver drink dispensers on a table near the gym bleachers.",
+    "global_clean": {
+      "video_id": "V3",
+      "time_s": 44.0,
+      "score": 0.236395
+    },
+    "region_clean": {
+      "video_id": "V3",
+      "time_s": 20.0,
+      "score": 0.256739
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V3",
+      "time_s": 20.0,
+      "score": 0.261113
+    },
+    "mixed_action_conservative": {
+      "video_id": "V3",
+      "time_s": 20.0,
+      "score": 0.254663
+    },
+    "mixed_action_regional": {
+      "video_id": "V3",
+      "time_s": 20.0,
+      "score": 0.26628
+    },
+    "context_global_action_local": {
+      "video_id": "V3",
+      "time_s": 20.0,
+      "score": 0.268321
+    }
+  },
+  {
+    "id": "Q09",
+    "clean": "the orange snack packets on a folding table near lockers.",
+    "focus": "the orange snack packets on a folding table near lockers.",
+    "global_clean": {
+      "video_id": "V4",
+      "time_s": 4.5,
+      "score": 0.257103
+    },
+    "region_clean": {
+      "video_id": "V4",
+      "time_s": 14.0,
+      "score": 0.278278
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V4",
+      "time_s": 14.0,
+      "score": 0.272293
+    },
+    "mixed_action_conservative": {
+      "video_id": "V4",
+      "time_s": 14.0,
+      "score": 0.268437
+    },
+    "mixed_action_regional": {
+      "video_id": "V4",
+      "time_s": 14.0,
+      "score": 0.284301
+    },
+    "context_global_action_local": {
+      "video_id": "V4",
+      "time_s": 14.0,
+      "score": 0.285672
+    }
+  },
+  {
+    "id": "Q10",
+    "clean": "a person in a red top standing on the wooden gym floor to the left of the entire block of chairs.",
+    "focus": "a person standing on the wooden gym floor to the left of the entire block of chairs.",
+    "global_clean": {
+      "video_id": "V3",
+      "time_s": 54.5,
+      "score": 0.316712
+    },
+    "region_clean": {
+      "video_id": "V3",
+      "time_s": 36.0,
+      "score": 0.321815
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V3",
+      "time_s": 35.0,
+      "score": 0.325844
+    },
+    "mixed_action_conservative": {
+      "video_id": "V3",
+      "time_s": 35.0,
+      "score": 0.328628
+    },
+    "mixed_action_regional": {
+      "video_id": "V3",
+      "time_s": 35.0,
+      "score": 0.331107
+    },
+    "context_global_action_local": {
+      "video_id": "V3",
+      "time_s": 35.0,
+      "score": 0.330907
+    }
+  },
+  {
+    "id": "Q11",
+    "clean": "a person in a black jacket, green shoes and a high bun bending over a bag on the floor.",
+    "focus": "a person bending over a bag on the floor.",
+    "global_clean": {
+      "video_id": "V1",
+      "time_s": 1.5,
+      "score": 0.211027
+    },
+    "region_clean": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.250369
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.255805
+    },
+    "mixed_action_conservative": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.263551
+    },
+    "mixed_action_regional": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.283441
+    },
+    "context_global_action_local": {
+      "video_id": "V1",
+      "time_s": 5.0,
+      "score": 0.282162
+    }
+  },
+  {
+    "id": "Q12",
+    "clean": "someone in light blue reaching toward the drinks on the table next to the gym bleachers.",
+    "focus": "someone reaching toward the drinks on the table next to the gym bleachers.",
+    "global_clean": {
+      "video_id": "V3",
+      "time_s": 54.5,
+      "score": 0.274208
+    },
+    "region_clean": {
+      "video_id": "V3",
+      "time_s": 38.0,
+      "score": 0.292429
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V3",
+      "time_s": 38.0,
+      "score": 0.291272
+    },
+    "mixed_action_conservative": {
+      "video_id": "V3",
+      "time_s": 38.0,
+      "score": 0.284564
+    },
+    "mixed_action_regional": {
+      "video_id": "V3",
+      "time_s": 52.0,
+      "score": 0.295271
+    },
+    "context_global_action_local": {
+      "video_id": "V3",
+      "time_s": 38.0,
+      "score": 0.298475
+    }
+  },
+  {
+    "id": "Q13",
+    "clean": "a person in a blue shirt getting up from the chair behind the snack table.",
+    "focus": "a person getting up from the chair behind the snack table.",
+    "global_clean": {
+      "video_id": "V4",
+      "time_s": 48.0,
+      "score": 0.274958
+    },
+    "region_clean": {
+      "video_id": "V4",
+      "time_s": 56.0,
+      "score": 0.280249
+    },
+    "mixed_caption_conservative": {
+      "video_id": "V4",
+      "time_s": 10.0,
+      "score": 0.289159
+    },
+    "mixed_action_conservative": {
+      "video_id": "V4",
+      "time_s": 56.0,
+      "score": 0.283736
+    },
+    "mixed_action_regional": {
+      "video_id": "V4",
+      "time_s": 56.0,
+      "score": 0.289816
+    },
+    "context_global_action_local": {
+      "video_id": "V4",
+      "time_s": 56.0,
+      "score": 0.29068
+    }
+  }
+]
